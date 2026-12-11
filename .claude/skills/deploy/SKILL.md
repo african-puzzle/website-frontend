@@ -1,6 +1,6 @@
 ---
 name: deploy
-description: Build and deploy the Astro site to GitHub Pages. Checks build, verifies output, and manages GitHub Actions workflow.
+description: Build and deploy the Astro site to GitHub Pages. Checks build, verifies output, and checks the existing GitHub Actions workflows (never writes them).
 disable-model-invocation: true
 ---
 
