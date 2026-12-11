@@ -9,45 +9,14 @@ Deploy the site to GitHub Pages.
 ## Steps
 
 1. **Pre-flight checks**:
-   - Run `npm run build` and verify no errors
+   - Run `npm run check` and `npm run build`, and verify no errors
    - Check `dist/` output size and page count
    - Verify all locale pages exist in output
 
-2. **GitHub Actions workflow** (`.github/workflows/deploy.yml`):
-   ```yaml
-   name: Deploy to GitHub Pages
-   on:
-     push:
-       branches: [main]
-     workflow_dispatch:
-   permissions:
-     contents: read
-     pages: write
-     id-token: write
-   jobs:
-     build:
-       runs-on: ubuntu-latest
-       steps:
-         - uses: actions/checkout@v4
-         - uses: actions/setup-node@v4
-           with:
-             node-version: 20
-             cache: npm
-         - run: npm ci
-         - run: npm run build
-         - uses: actions/upload-pages-artifact@v3
-           with:
-             path: dist/
-     deploy:
-       needs: build
-       runs-on: ubuntu-latest
-       environment:
-         name: github-pages
-         url: ${{ steps.deployment.outputs.page_url }}
-       steps:
-         - id: deployment
-           uses: actions/deploy-pages@v4
-   ```
+2. **GitHub Actions workflows**: they already exist. Read them; do not create, replace or rewrite them.
+   - `.github/workflows/deploy.yml` runs on every push to `main`: Node 22, `npm ci`, `npm run check`, `npm run build`, then deploys `dist/` to GitHub Pages. If the build or deploy fails on `main`, its `report-failure` job opens a "Deploy failed:" issue.
+   - `.github/workflows/ci.yml` runs the same checks (Node 22, `npm run check`, `npm run build`) on each pull request.
+   - A change to a workflow file goes in its own pull request, only when the operator asks for it.
 
 3. **Custom domain**: Ensure `public/CNAME` contains `africanpuzzle.com`
 
