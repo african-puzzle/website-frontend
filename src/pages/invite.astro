@@ -3,10 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import { t, defaultLocale, locales, localeNames, localePaths } from '../i18n/utils';
 ---
 
-<Layout title={t(defaultLocale, 'invite.eyebrow')} lang={defaultLocale}>
+<Layout title={t(defaultLocale, 'invite.eyebrow')} description={t(defaultLocale, 'invite.title')} lang={defaultLocale}>
   <!-- Opens the page in the first phone language that the site has, else in French; keeps the code -->
   <script is:inline define:vars={{ locales, defaultLocale }}>
-    const wanted = navigator.languages.map((l) => l.toLowerCase().split('-')[0]);
+    const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.toLowerCase().split('-')[0]);
     const locale = wanted.find((l) => locales.includes(l)) || defaultLocale;
     location.replace(`/${locale}/invite/${location.search}`);
   </script>

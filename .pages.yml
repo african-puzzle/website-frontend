@@ -761,7 +761,7 @@ content:
             required: true
           - name: launched
             label: App launched
-            description: "On: the homepage shows the Google Play badge instead of \"Contact us\"."
+            description: "On: the homepage shows the Google Play badge instead of \"Contact us\", and /invite shows the store buttons. Check the two store URLs first."
             type: boolean
             default: false
           - { name: instagramHandle, label: Instagram handle, type: string, required: true }

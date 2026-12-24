@@ -11,7 +11,7 @@ const { lang, class: className = '' } = Astro.props;
 ---
 
 {storesReady ? (
-  <div class:list={['flex flex-wrap items-center justify-center gap-4', className]}>
+  <div class:list={['flex flex-col sm:flex-row items-center justify-center gap-4', className]}>
     {appStoreUrl && (
       <a
         href={appStoreUrl}

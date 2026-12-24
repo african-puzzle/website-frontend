@@ -103,9 +103,9 @@ const pill = 'min-h-12 w-full sm:w-auto rounded-full px-7 py-3.5 text-sm font-bo
       el.hidden = el.dataset.view !== view;
     });
 
-    // The language menu keeps the code
+    // The language menu keeps the code; the final slash avoids a redirect
     document.querySelectorAll('nav a[href$="/invite"]').forEach((a) => {
-      a.href += location.search;
+      a.href += `/${location.search}`;
     });
     if (!valid) return;
 
@@ -115,16 +115,18 @@ const pill = 'min-h-12 w-full sm:w-auto rounded-full px-7 py-3.5 text-sm font-bo
 
     const copy = root.querySelector('[data-copy]');
     const label = copy.textContent;
+    let timer;
     copy.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(given);
         copy.textContent = copy.dataset.done;
-        setTimeout(() => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
           copy.textContent = label;
         }, 2500);
       } catch {
         // The browser refused: select the code so that the person can copy it
-        getSelection().selectAllChildren(code);
+        getSelection()?.selectAllChildren(code);
       }
     });
   })();
