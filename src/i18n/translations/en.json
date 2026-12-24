@@ -107,7 +107,8 @@
     "play_badge_live_alt": "Get it on Google Play",
     "app_badge_alt": "Coming soon on the App Store",
     "app_badge_eyebrow": "Coming soon on the",
-    "app_badge_title": "App Store"
+    "app_badge_title": "App Store",
+    "stores_soon": "Coming soon on the App Store and Google Play"
   },
   "theme": {
     "label": "Theme",
@@ -154,5 +155,23 @@
     "body": "African Puzzle WORKS helps artisans and creatives structure their business. We work with associations, training schools and institutions that support craftspeople.",
     "cta": "Let's talk",
     "team_link": "Meet the team"
+  },
+  "invite": {
+    "eyebrow": "Invitation",
+    "title": "A friend invites you to African Puzzle WORKS",
+    "code_label": "Your invitation code",
+    "copy": "Copy the code",
+    "copied": "Code copied",
+    "step_install": "Install the app",
+    "step_code": "Enter this code when you sign up",
+    "have_app": "I already have the app",
+    "have_app_hint": "Nothing opens? Install the app first.",
+    "computer_hint": "Are you on a computer? Open this link on your phone.",
+    "no_code_title": "Install African Puzzle WORKS",
+    "no_code_body": "Your clients, your appointments and your photos, all in one place.",
+    "bad_code_title": "This invitation code is not valid",
+    "bad_code_body": "Ask your friend to send you the link again. You can also sign up without a code.",
+    "app_badge_live_eyebrow": "Download on the",
+    "keep_code": "Keep your code for when you sign up."
   }
 }

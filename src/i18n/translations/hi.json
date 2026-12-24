@@ -107,7 +107,8 @@
     "play_badge_live_alt": "Google Play पर पाएँ",
     "app_badge_alt": "जल्द ही App Store पर",
     "app_badge_eyebrow": "जल्द ही",
-    "app_badge_title": "App Store पर"
+    "app_badge_title": "App Store पर",
+    "stores_soon": "App Store और Google Play पर जल्द आ रहा है"
   },
   "theme": {
     "label": "थीम",
@@ -154,5 +155,23 @@
     "body": "African Puzzle WORKS कारीगरों और रचनाकारों को अपना कारोबार व्यवस्थित करने में मदद करता है। हम उन संघों, प्रशिक्षण स्कूलों और संस्थाओं के साथ काम करते हैं जो कारीगरों का साथ देती हैं।",
     "cta": "बात करें",
     "team_link": "टीम से मिलें"
+  },
+  "invite": {
+    "eyebrow": "आमंत्रण",
+    "title": "आपके मित्र ने आपको African Puzzle WORKS पर आमंत्रित किया है",
+    "code_label": "आपका आमंत्रण कोड",
+    "copy": "कोड कॉपी करें",
+    "copied": "कोड कॉपी हो गया",
+    "step_install": "ऐप इंस्टॉल करें",
+    "step_code": "साइन अप करते समय यह कोड डालें",
+    "have_app": "मेरे पास ऐप पहले से है",
+    "have_app_hint": "कुछ नहीं खुला? पहले ऐप इंस्टॉल करें।",
+    "computer_hint": "आप कंप्यूटर पर हैं? यह लिंक अपने फ़ोन पर खोलें।",
+    "no_code_title": "African Puzzle WORKS इंस्टॉल करें",
+    "no_code_body": "आपके ग्राहक, अपॉइंटमेंट और फ़ोटो, सब एक ही जगह।",
+    "bad_code_title": "यह आमंत्रण कोड मान्य नहीं है",
+    "bad_code_body": "अपने मित्र से लिंक दोबारा भेजने को कहें। आप बिना कोड के भी साइन अप कर सकते हैं।",
+    "app_badge_live_eyebrow": "डाउनलोड करें",
+    "keep_code": "साइन अप के लिए अपना कोड संभालकर रखें।"
   }
 }

@@ -59,6 +59,7 @@ export const localeNames: Record<Locale, string> = {
 export const localePaths: Record<Locale, Record<string, string>> = {
   fr: {
     home: '/fr',
+    invite: '/fr/invite',
     about: '/fr/a-propos',
     contact: '/fr/contact',
     media: '/fr/medias',
@@ -66,6 +67,7 @@ export const localePaths: Record<Locale, Record<string, string>> = {
   },
   en: {
     home: '/en',
+    invite: '/en/invite',
     about: '/en/about',
     contact: '/en/contact',
     media: '/en/media',
@@ -73,6 +75,7 @@ export const localePaths: Record<Locale, Record<string, string>> = {
   },
   pcm: {
     home: '/pcm',
+    invite: '/pcm/invite',
     about: '/pcm/about',
     contact: '/pcm/contact',
     media: '/pcm/media',
@@ -80,6 +83,7 @@ export const localePaths: Record<Locale, Record<string, string>> = {
   },
   hi: {
     home: '/hi',
+    invite: '/hi/invite',
     about: '/hi/about',
     contact: '/hi/contact',
     media: '/hi/media',
@@ -87,6 +91,7 @@ export const localePaths: Record<Locale, Record<string, string>> = {
   },
   ar: {
     home: '/ar',
+    invite: '/ar/invite',
     about: '/ar/about',
     contact: '/ar/contact',
     media: '/ar/media',

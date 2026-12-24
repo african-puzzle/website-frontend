@@ -107,7 +107,8 @@
     "play_badge_live_alt": "احصل عليه من Google Play",
     "app_badge_alt": "قريبًا على App Store",
     "app_badge_eyebrow": "قريبًا على",
-    "app_badge_title": "App Store"
+    "app_badge_title": "App Store",
+    "stores_soon": "قريبًا على App Store و Google Play"
   },
   "theme": {
     "label": "المظهر",
@@ -154,5 +155,23 @@
     "body": "يساعد African Puzzle WORKS الحِرفيين والمبدعين على تنظيم أعمالهم. نعمل مع الجمعيات ومدارس التدريب والمؤسسات التي تدعم أصحاب الحِرف.",
     "cta": "لنتحدث",
     "team_link": "تعرّف على الفريق"
+  },
+  "invite": {
+    "eyebrow": "دعوة",
+    "title": "صديقك يدعوك إلى African Puzzle WORKS",
+    "code_label": "رمز دعوتك",
+    "copy": "نسخ الرمز",
+    "copied": "تم نسخ الرمز",
+    "step_install": "ثبّت التطبيق",
+    "step_code": "أدخل هذا الرمز عند التسجيل",
+    "have_app": "لديّ التطبيق بالفعل",
+    "have_app_hint": "لم يُفتح شيء؟ ثبّت التطبيق أولًا.",
+    "computer_hint": "هل تستخدم الكمبيوتر؟ افتح هذا الرابط على هاتفك.",
+    "no_code_title": "ثبّت African Puzzle WORKS",
+    "no_code_body": "زبائنك ومواعيدك وصورك، كلها في مكان واحد.",
+    "bad_code_title": "رمز الدعوة هذا غير صالح",
+    "bad_code_body": "اطلب من صديقك إرسال الرابط مرة أخرى. يمكنك أيضًا التسجيل بدون رمز.",
+    "app_badge_live_eyebrow": "تنزيل من",
+    "keep_code": "احتفظ برمزك للتسجيل."
   }
 }

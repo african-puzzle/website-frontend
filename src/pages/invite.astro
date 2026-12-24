@@ -1,0 +1,18 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { t, defaultLocale, locales, localeNames, localePaths } from '../i18n/utils';
+---
+
+<Layout title={t(defaultLocale, 'invite.eyebrow')} lang={defaultLocale}>
+  <!-- Opens the page in the first phone language that the site has, else in French; keeps the code -->
+  <script is:inline define:vars={{ locales, defaultLocale }}>
+    const wanted = navigator.languages.map((l) => l.toLowerCase().split('-')[0]);
+    const locale = wanted.find((l) => locales.includes(l)) || defaultLocale;
+    location.replace(`/${locale}/invite/${location.search}`);
+  </script>
+  <ul class="pt-28 pb-20 space-y-4 text-center text-lg font-semibold">
+    {locales.map((l) => (
+      <li><a href={localePaths[l].invite} lang={l}>{localeNames[l]}</a></li>
+    ))}
+  </ul>
+</Layout>
