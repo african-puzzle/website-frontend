@@ -115,12 +115,9 @@ components:
     fields:
       - { name: banner_title, label: "Banner text (before launch)", type: text }
       - { name: banner_title_live, label: "Banner text (after launch)", type: text }
-      - { name: coming_soon, label: "\"Coming soon\" text under the store badges (before launch)", type: string }
-      - { name: play_badge_alt, label: "Google Play badge: description for screen readers (before launch)", type: string }
       - { name: play_badge_live_alt, label: "Google Play badge: description for screen readers (after launch, also the top download button)", type: string }
-      - { name: app_badge_alt, label: "App Store badge: description for screen readers", type: string }
-      - { name: app_badge_eyebrow, label: "App Store badge: small text", type: string }
       - { name: app_badge_title, label: "App Store badge: large text", type: string }
+      - { name: stores_soon, label: "Text in place of the store buttons (before launch)", type: string }
   about:
     label: "About page"
     type: object
@@ -211,6 +208,26 @@ components:
     fields:
       - { name: title, label: "Headline (also the browser tab title)", type: string }
       - { name: description, label: "Text under the headline", type: text }
+  invite:
+    label: "Invitation from a friend (/invite)"
+    type: object
+    fields:
+      - { name: eyebrow, label: "Small label above the headline (also the browser tab title)", type: string }
+      - { name: title, label: "Headline", type: string }
+      - { name: code_label, label: "Text above the code", type: string }
+      - { name: copy, label: "Button: copy the code", type: string }
+      - { name: copied, label: "Button after the copy", type: string }
+      - { name: step_install, label: "Text above the store buttons (after launch)", type: string }
+      - { name: step_code, label: "Text under the store buttons (after launch)", type: string }
+      - { name: keep_code, label: "Text about the code (before launch)", type: string }
+      - { name: have_app, label: "Button: open the app", type: string }
+      - { name: have_app_hint, label: "Text under the button that opens the app", type: string }
+      - { name: computer_hint, label: "Text on a computer, in place of the button that opens the app", type: string }
+      - { name: no_code_title, label: "Headline of a link with no code", type: string }
+      - { name: no_code_body, label: "Text of a link with no code", type: text }
+      - { name: bad_code_title, label: "Headline of a link with a wrong code", type: string }
+      - { name: bad_code_body, label: "Text of a link with a wrong code", type: text }
+      - { name: app_badge_live_eyebrow, label: "App Store button: small text", type: string }
   instagram:
     label: "Instagram photos (contact page)"
     type: object
@@ -475,6 +492,7 @@ content:
           - { name: theme, component: theme }
           - { name: error, component: error }
           - { name: checkout, component: checkout }
+          - { name: invite, component: invite }
           - { name: instagram, component: instagram }
       - name: whole-site-en
         label: Menu, footer and other text on every page (English)
@@ -489,6 +507,7 @@ content:
           - { name: theme, component: theme }
           - { name: error, component: error }
           - { name: checkout, component: checkout }
+          - { name: invite, component: invite }
           - { name: instagram, component: instagram }
       - name: whole-site-pcm
         label: Menu, footer and other text on every page (Pidgin)
@@ -503,6 +522,7 @@ content:
           - { name: theme, component: theme }
           - { name: error, component: error }
           - { name: checkout, component: checkout }
+          - { name: invite, component: invite }
           - { name: instagram, component: instagram }
       - name: whole-site-hi
         label: Menu, footer and other text on every page (Hindi)
@@ -517,6 +537,7 @@ content:
           - { name: theme, component: theme }
           - { name: error, component: error }
           - { name: checkout, component: checkout }
+          - { name: invite, component: invite }
           - { name: instagram, component: instagram }
       - name: whole-site-ar
         label: Menu, footer and other text on every page (Arabic)
@@ -531,6 +552,7 @@ content:
           - { name: theme, component: theme }
           - { name: error, component: error }
           - { name: checkout, component: checkout }
+          - { name: invite, component: invite }
           - { name: instagram, component: instagram }
   - name: site-content
     label: Site content
@@ -718,6 +740,13 @@ content:
         path: src/content/settings/site.json
         format: json
         fields:
+          - name: appStoreUrl
+            label: App Store URL
+            description: "Leave empty until the app is on the App Store: an empty address hides the button on /invite."
+            type: string
+            pattern:
+              regex: '^$|^https://apps\.apple\.com/.*$'
+              message: Must be an App Store URL, or empty
           - name: playStoreUrl
             label: Play Store URL
             type: string
@@ -732,7 +761,7 @@ content:
             required: true
           - name: launched
             label: App launched
-            description: "On: the homepage shows the Google Play badge instead of \"Contact us\"."
+            description: "On: the homepage shows the Google Play badge instead of \"Contact us\", and /invite shows the store buttons. Check the two store URLs first."
             type: boolean
             default: false
           - { name: instagramHandle, label: Instagram handle, type: string, required: true }

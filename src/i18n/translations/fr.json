@@ -99,12 +99,9 @@
   "download": {
     "banner_title": "African Puzzle WORKS, l'assistant des artisans. Disponible cet automne 2026.",
     "banner_title_live": "African Puzzle WORKS, l'assistant des artisans. Disponible sur Google Play.",
-    "coming_soon": "Bientôt disponible",
-    "play_badge_alt": "Bientôt sur Google Play",
     "play_badge_live_alt": "Disponible sur Google Play",
-    "app_badge_alt": "Bientôt sur l'App Store",
-    "app_badge_eyebrow": "Bientôt sur",
-    "app_badge_title": "l'App Store"
+    "app_badge_title": "l'App Store",
+    "stores_soon": "Bientôt sur l'App Store et Google Play"
   },
   "footer": {
     "rights": "Tous droits réservés",
@@ -154,5 +151,23 @@
     "body": "African Puzzle WORKS aide les artisans et créatifs à structurer leur activité. Nous travaillons avec des associations, des écoles de formation et des institutions qui accompagnent l'artisanat.",
     "cta": "Parlons-en",
     "team_link": "Découvrir l'équipe"
+  },
+  "invite": {
+    "eyebrow": "Invitation",
+    "title": "Un ami vous invite sur African Puzzle WORKS",
+    "code_label": "Votre code d'invitation",
+    "copy": "Copier le code",
+    "copied": "Code copié",
+    "step_install": "Installez l'application",
+    "step_code": "Saisissez ce code à l'inscription",
+    "have_app": "J'ai déjà l'application",
+    "have_app_hint": "Rien ne s'ouvre ? Installez d'abord l'application.",
+    "computer_hint": "Vous êtes sur un ordinateur ? Ouvrez ce lien sur votre téléphone.",
+    "no_code_title": "Installez African Puzzle WORKS",
+    "no_code_body": "Vos clients, vos rendez-vous et vos photos, au même endroit.",
+    "bad_code_title": "Ce code d'invitation n'est pas valable",
+    "bad_code_body": "Demandez à votre ami de vous renvoyer le lien. Vous pouvez aussi vous inscrire sans code.",
+    "app_badge_live_eyebrow": "Télécharger dans",
+    "keep_code": "Gardez votre code pour l'inscription."
   }
 }
