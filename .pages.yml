@@ -115,11 +115,7 @@ components:
     fields:
       - { name: banner_title, label: "Banner text (before launch)", type: text }
       - { name: banner_title_live, label: "Banner text (after launch)", type: text }
-      - { name: coming_soon, label: "\"Coming soon\" text under the store badges (before launch)", type: string }
-      - { name: play_badge_alt, label: "Google Play badge: description for screen readers (before launch)", type: string }
       - { name: play_badge_live_alt, label: "Google Play badge: description for screen readers (after launch, also the top download button)", type: string }
-      - { name: app_badge_alt, label: "App Store badge: description for screen readers", type: string }
-      - { name: app_badge_eyebrow, label: "App Store badge: small text", type: string }
       - { name: app_badge_title, label: "App Store badge: large text", type: string }
       - { name: stores_soon, label: "Text in place of the store buttons (before launch)", type: string }
   about:
