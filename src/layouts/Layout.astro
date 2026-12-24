@@ -12,13 +12,13 @@ interface Props {
   schemaType?: string; // WebPage-family type, e.g. AboutPage, ContactPage
 }
 
-// Per-locale fallback so no page ships an empty meta description
+// Per-locale fallback so no page ships an empty meta description (same text as the home page)
 const DEFAULT_DESCRIPTIONS: Record<Locale, string> = {
-  fr: "African Puzzle : l'application mobile de puzzles qui célèbre l'art et la culture africaine. Découvrez des œuvres d'artistes africains en jouant.",
-  en: 'African Puzzle: the mobile puzzle app celebrating African art and culture. Discover works by African artists while you play.',
-  pcm: 'African Puzzle: mobile puzzle app wey dey celebrate African art and culture. Play and discover work from African artists.',
-  hi: 'African Puzzle: एक मोबाइल पज़ल ऐप जो अफ़्रीकी कला और संस्कृति का उत्सव मनाता है। खेलते हुए अफ़्रीकी कलाकारों की कृतियाँ खोजें।',
-  ar: 'African Puzzle: تطبيق ألغاز للهاتف المحمول يحتفي بالفن والثقافة الأفريقية. اكتشف أعمال فنانين أفارقة وأنت تلعب.',
+  fr: "African Puzzle WORKS — l'application qui organise le quotidien des artisans, couturiers, créatifs et entrepreneurs : clients, mesures, rendez-vous et paiements.",
+  en: 'African Puzzle WORKS — the app that organizes daily life for artisans, tailors, creatives and entrepreneurs: clients, measurements, appointments and payments.',
+  pcm: 'African Puzzle WORKS — di app wey dey arrange work for artisans, tailors, creatives and business people: clients, measurements, appointments and payments.',
+  hi: 'African Puzzle WORKS: कारीगरों, दर्ज़ियों, रचनाकारों और उद्यमियों के लिए ऐप, जो ग्राहक, माप, अपॉइंटमेंट और भुगतान सँभालता है।',
+  ar: 'African Puzzle WORKS، التطبيق الذي ينظّم الأنشطة اليومية للحِرفيين والخياطين والمبدعين ورواد الأعمال: العملاء والقياسات والمواعيد والمدفوعات.',
 };
 
 const { title, description: descriptionProp, lang, schemaType = 'WebPage' } = Astro.props;
