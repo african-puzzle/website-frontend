@@ -1,6 +1,6 @@
 ---
 title: "African Puzzle Privacy Policy for Your Eyes"
-effectiveDate: "EFFECTIVE UPDATE: May 01, 2021"
+effectiveDate: "EFFECTIVE UPDATE: December 27, 2026"
 locale: pcm
 ---
 
@@ -18,7 +18,7 @@ locale: pcm
 <p>We collect personal information when you provide it to us, when you use our services and when other sources provide it to us, as described below.</p>
 
 <h3>A. Information you provide to us</h3>
-<p><strong>Account creation:</strong> When you create an account or use the Services, we collect information such as your name, email address, password and your role within your team or company. If you choose to grant permission, the African Puzzle WORKS application accesses your device's contacts and photos to enhance your experience with the application. African Puzzle WORKS does not store your content on company servers, meaning any content you save in the application - such as text, images, photos, contacts, numbers and voice notes - is stored only on your device. We respect your privacy and will never share this information without your explicit consent.</p>
+<p><strong>Account creation:</strong> When you create an account or use the Services, we collect information such as your name, email address, password and your role within your team or company. If you choose to grant permission, the African Puzzle WORKS application accesses your device's contacts and photos to enhance your experience with the application. African Puzzle WORKS does not store your content on company servers, meaning any content you save in the application - such as text, images, photos, contacts, numbers and voice notes - is stored only on your device. We respect your privacy and will never share this information without your explicit consent. Exception: the usage statistics contain the amounts of money that you write. They are on from the start, and you can stop them (see section 1, B).</p>
 <p><strong>Your communications with us:</strong> We collect personal information such as your email address, phone number or mailing address when you request information about our services, subscribe to our newsletter, request technical or customer support, or otherwise communicate with us. We also collect the content of messages or attachments you may send us, as well as other information you choose to provide, which may be associated with your communications.</p>
 <p><strong>Payment information:</strong> When you choose to subscribe to our service, we collect payment information to enable you to pay us. We use third-party payment providers to process payments on the Services. We may receive information associated with your payment information, such as billing address and transaction information, but we do not directly store payment information on the Services.</p>
 <p><strong>Surveys:</strong> We may contact you to participate in surveys. If you decide to participate, you may be asked to provide certain information that may include personal data.</p>
@@ -33,6 +33,28 @@ locale: pcm
 <p><strong>Cookies:</strong> Cookies are small text files placed in device browsers to remember their preferences. Most browsers allow you to block and delete cookies. However, if you do so, the services may not function properly.</p>
 <p><strong>Pixel Tags / Web Beacons:</strong> A pixel tag (also known as a web beacon) is a piece of code embedded in services that collects information about engagement in services.</p>
 <p><strong>Analytics:</strong> We may also use third-party service providers to collect and process analytics data and other information about our services.</p>
+<h3>Usage statistics and crash reports of the app</h3>
+<p>The African Puzzle WORKS app sends usage statistics. They help us see what is useful and what does not work.</p>
+<p><strong>Which data is sent</strong></p>
+<ul>
+  <li>What you do in the app, when and how often: for example a project created, a search made, a payment added. Also the length of your visits, the errors shown and the type of connection (Wi-Fi or mobile network).</li>
+  <li><strong>The amounts of money</strong> that you write in the app: price, amount paid and currency.</li>
+  <li>Your profession, the language of the app, your city and your country.</li>
+  <li>A random installation number. It does not contain your name, your email address or your phone number. The app also adds a number for each visit and for each message.</li>
+  <li>The make and model of your phone, its system, its screen size, its language, its time zone and the version of the app.</li>
+  <li>Your IP address is visible when the phone connects. We ask PostHog not to work out from it where you are.</li>
+</ul>
+<p>Not sent in these statistics: your name, the names and numbers of your contacts, your notes, your photos, your videos and your recordings.</p>
+<p><strong>When it is sent</strong></p>
+<p>Usually once a day, when you open the app with an Internet connection, and after each completed online backup. If a sending fails, the app tries again later.</p>
+<p><strong>Where it goes</strong></p>
+<p>To PostHog, a statistics company. The data is stored in Frankfurt, Germany. PostHog can have some data processed outside the European Union and publishes the list of its <a href="https://posthog.com/subprocessors">subprocessors</a>. Before the daily sending, the app also contacts a Google address to check the Internet connection. Google then sees your IP address, but no statistics.</p>
+<p><strong>How long it is kept</strong></p>
+<p>PostHog keeps the actions and the crash reports for 1 year. It then erases them, but not always immediately. The profession, language, city and country linked to the installation number stay until we erase them.</p>
+<p><strong>Crash reports</strong></p>
+<p>If the app has a serious error, it prepares a report: the type of error, the message, the technical trace and the version of the app. Before sending, it masks the email addresses, phone numbers and file paths that it recognises. It cannot recognise a name, so an error message can, rarely, hold one. The report goes to PostHog the next time the app starts, with the same installation number and the same information about the phone.</p>
+<p><strong>How to refuse</strong></p>
+<p>The statistics and the reports are on from the start. To stop them, open Account → Security and data → "Usage statistics". The app then sends no more statistics and no more crash reports, and it erases those that wait on the phone. This button does not erase what PostHog already has.</p>
 
 <h3>C. Information from other sources</h3>
 <p>We may obtain information about you from other sources, including through third-party services and organizations. If you choose to use the Google Contacts feature in our services, we will be able to view your contacts via the Google People API. The sole use of this data is to populate auto-completion of your contacts when sending invitation emails. African Puzzle works will not use this data for any other purpose.</p>
@@ -62,6 +84,9 @@ locale: pcm
   <li>Enforcing our Terms of Use,</li>
   <li>Enforcing our legal obligations.</li>
 </ul>
+<ul>
+  <li>PostHog (statistics and crash reports of the app, Germany)</li>
+</ul>
 
 <h2>3. Disclosure of your information to third parties</h2>
 <p>We may share your personal information with the following categories of third parties:</p>
@@ -70,10 +95,10 @@ locale: pcm
 <p><strong>Advertising partners:</strong> We do not use or share your information to advertise third-party products or services through the Services. We may use and share your personal information with third-party advertising partners to market our own Services.</p>
 
 <h2>4. International data transfers</h2>
-<p>All information we process is processed and stored in France. We strive to protect your information in accordance with the requirements of laws applicable to the European Commission.</p>
+<p>The information of your account is stored in France. The usage statistics and crash reports of the app are stored in Germany (see section 1, B). We strive to protect your information in accordance with the requirements of laws applicable to the European Commission.</p>
 
 <h2>5. Your choices</h2>
-<p>You have the right to object to or refuse certain uses of your personal information. When you have consented to the processing of your personal information, you may withdraw that consent at any time by contacting us as described below.</p>
+<p>You have the right to object to or refuse certain uses of your personal information. When you have consented to the processing of your personal information, you may withdraw that consent at any time by contacting us as described below. For the app, the "Usage statistics" button stops the collection of the statistics (see section 1, B).</p>
 
 <h2>6. Your right to privacy</h2>
 <p>Depending on your location and in accordance with applicable laws, you may have the right to:</p>
