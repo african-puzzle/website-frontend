@@ -1,0 +1,61 @@
+---
+import { t, localeNames } from '../../i18n/utils';
+import { HELP_LANGS, parentOf, tabIcon, type HelpSite } from '../../lib/help';
+
+interface Props {
+  site: HelpSite;
+  code: string;
+}
+
+const { site, code } = Astro.props;
+const { lang } = site;
+const parent = parentOf(code);
+const back = parent === 'H1' ? t(lang, 'help.all_help') : (site.pages.get(parent)?.title ?? '');
+---
+
+<header class="help-head">
+  <div class="help-width">
+    <div class="help-bar">
+      {code === 'H1' ? (
+        <a class="help-back" href={`/${lang}/`}>{t(lang, 'help.site_name')}</a>
+      ) : (
+        <a class="help-back help-back-arrow" href={site.url(parent)}>
+          <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          <Fragment set:html={tabIcon(parent)} />
+          {back}
+        </a>
+      )}
+      <details class="help-lang">
+        <summary aria-label={`${t(lang, 'help.language')}: ${localeNames[lang]}`}>
+          {localeNames[lang]}
+          <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </summary>
+        <ul>
+          {HELP_LANGS.map((l) => (
+            <li>
+              <a href={site.url(code, l)} lang={l} hreflang={l} aria-current={l === lang ? 'page' : undefined}>
+                {localeNames[l]}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    </div>
+    <h1>{site.pages.get(code)?.title}</h1>
+  </div>
+</header>
+
+<script>
+  // The language list also closes on Escape and on a tap outside it.
+  const list = document.querySelector<HTMLDetailsElement>('.help-lang');
+  if (list) {
+    document.addEventListener('pointerdown', (e) => {
+      if (!list.contains(e.target as Node)) list.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !list.open) return;
+      list.open = false;
+      list.querySelector('summary')!.focus();
+    });
+  }
+</script>

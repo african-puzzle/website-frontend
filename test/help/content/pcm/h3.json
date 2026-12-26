@@ -1,0 +1,35 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "Dis page allow you create and arrange all your albums.",
+  "recordingTask": "make album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make album",
+      "steps": [
+        {
+          "text": "Tap di yellow button {yellow}."
+        },
+        {
+          "text": "Write name for di album."
+        },
+        {
+          "text": "Tap **Save**."
+        }
+      ],
+      "result": "Di album go show with im cover."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Make contact choose photos"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,71 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Create your account and log in",
+  "slug": "account",
+  "lead": "Create your account, then write the code that you get.",
+  "recordingTask": "create an account",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Create your account",
+      "steps": [
+        {
+          "text": "Tap **Sign up**."
+        },
+        {
+          "text": "Choose **Email**, then write your email address."
+        },
+        {
+          "text": "Write your first name and your last name. Then tap **Continue**."
+        },
+        {
+          "text": "Choose your activity sector, your language and your gender. Tick the box to accept the terms."
+        },
+        {
+          "text": "Tap **Start**."
+        },
+        {
+          "text": "Write the code that you got."
+        }
+      ],
+      "result": "Your account is created."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You can also choose **SMS** or **WhatsApp**. Then write your phone number."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "The first time you open the app, choose its language. After the introduction, the sign-up can open by itself."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "During sign-up, the app can ask for your location. It then chooses your country and your country code. Tap **OK** to continue."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H2",
+      "line": "Create your first project"
+    }
+  ],
+  "questions": [
+    {
+      "question": "The code did not come",
+      "answer": "Wait for the end of the countdown. Then tap the option to send the code again, below the code.",
+      "page": ""
+    },
+    {
+      "question": "How do I log in again?",
+      "answer": "Tap **Log In**. Choose the method, write your email address or your number, then the code.",
+      "page": ""
+    }
+  ]
+}

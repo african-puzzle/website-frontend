@@ -1,0 +1,51 @@
+{
+  "code": "H10",
+  "built": true,
+  "title": "Bring from WhatsApp",
+  "slug": "import",
+  "lead": "Bring voice notes from WhatsApp enter one project.",
+  "recordingTask": "bring one voice note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Bring one voice note",
+      "steps": [
+        {
+          "text": "For WhatsApp, share di voice note to **African Puzzle WORKS**."
+        },
+        {
+          "text": "Choose di project."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "Di voice note dey inside di project."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You never get project? Tap **Create new project**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "One note wey pass 1 minute go show “Dis audio pass 1 minute”."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "You fit also share photos, videos or files to di app."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Record voice note"
+    }
+  ],
+  "questions": []
+}

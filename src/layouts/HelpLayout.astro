@@ -1,0 +1,49 @@
+---
+// Help pages: no site menu at the top (the help head replaces it), the site footer stays.
+// Hidden until the launch: noindex, nofollow, not in the sitemap or llms.txt, no link from other pages.
+import '../styles/global.css';
+import '../components/help/help.css';
+import Footer from '../components/layout/Footer.astro';
+import type { HelpLang } from '../lib/help';
+
+interface Props {
+  title: string;
+  description: string;
+  lang: HelpLang;
+}
+
+const { title, description, lang } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Anti-FOWT: apply theme before first paint -->
+    <script is:inline>
+      (function() {
+        const s = localStorage.getItem('theme');
+        const d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (s === 'dark' || (s !== 'light' && d)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content={description} />
+    <link rel="preload" href="/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/nunito-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>{title} | African Puzzle</title>
+  </head>
+  <body class="help min-h-screen flex flex-col">
+    <main class="flex-1">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

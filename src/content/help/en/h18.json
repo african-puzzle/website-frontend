@@ -1,0 +1,61 @@
+{
+  "code": "H18",
+  "built": true,
+  "title": "Problems",
+  "slug": "problems",
+  "lead": "Find your problem in the list. Tap it to see the answer.",
+  "recordingTask": "open the help of a screen",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Help inside the app",
+      "body": "At the top of the screen, tap the icon of a person who speaks. Read the help, or listen to it."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": [
+    {
+      "question": "The code did not come",
+      "answer": "On the code screen, wait for the end of the countdown. Then tap the option to send the code again.",
+      "page": "H16"
+    },
+    {
+      "question": "I do not see the menu button",
+      "answer": "The menu button has three lines. It is at the top left, on the 4 tabs: Album, Appointments, Projects and Contacts.",
+      "page": ""
+    },
+    {
+      "question": "My project is in the red tab",
+      "answer": "Its date has passed. You can mark it as revenue or as an expense.",
+      "page": "H12"
+    },
+    {
+      "question": "My voice note stops by itself",
+      "answer": "A voice note is 1 minute long at most.",
+      "page": "H9"
+    },
+    {
+      "question": "The app asks for a PIN code",
+      "answer": "It asks for this code before **Accounting**. The first time, you create this code. If you forget it, tap **Forgot PIN?**.",
+      "page": "H12"
+    },
+    {
+      "question": "I do not get the reminders",
+      "answer": "Allow notifications for the app in the settings of your phone.",
+      "page": "H6"
+    },
+    {
+      "question": "I want a copy of my data",
+      "answer": "In the menu, tap your name. In your account, you can download your data.",
+      "page": "H17"
+    },
+    {
+      "question": "I want to delete my account",
+      "answer": "In the menu, tap your name. Your account has **Delete account**.",
+      "page": "H17"
+    }
+  ]
+}

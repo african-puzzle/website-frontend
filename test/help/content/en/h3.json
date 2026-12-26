@@ -1,0 +1,35 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "This page allows you to create and organize all your albums.",
+  "recordingTask": "make an album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make an album",
+      "steps": [
+        {
+          "text": "Tap the yellow button {yellow}."
+        },
+        {
+          "text": "Write a name for the album."
+        },
+        {
+          "text": "Tap **Save**."
+        }
+      ],
+      "result": "The album shows with its cover."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Let a contact choose photos"
+    }
+  ],
+  "questions": []
+}

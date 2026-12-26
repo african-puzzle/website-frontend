@@ -1,0 +1,35 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "L'écran **Album** sert à créer et à organiser vos albums.",
+  "recordingTask": "créer un album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer un album",
+      "steps": [
+        {
+          "text": "Touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Écrivez le nom de l'album."
+        },
+        {
+          "text": "Touchez **Enregistrer**."
+        }
+      ],
+      "result": "L'album s'affiche avec sa couverture."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Laisser un contact choisir des photos"
+    }
+  ],
+  "questions": []
+}

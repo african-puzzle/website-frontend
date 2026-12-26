@@ -1,0 +1,51 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "L'écran **Album** sert à créer et à organiser vos albums.",
+  "recordingTask": "grouper des photos",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Grouper des photos",
+      "steps": [
+        {
+          "text": "Dans **Album**, touchez longuement une photo."
+        },
+        {
+          "text": "Touchez une autre photo."
+        },
+        {
+          "text": "Touchez **Grouper**."
+        }
+      ],
+      "result": "Les photos sont dans un groupe nommé **Groupe**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Ajouter du contenu",
+      "body": "Touchez le bouton jaune {yellow} pour ajouter une photo, une vidéo, un texte ou un fichier."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Vous pouvez aussi **Partager** ou **Effacer** les photos choisies."
+    },
+    {
+      "kind": "text",
+      "heading": "Choisir la couverture",
+      "body": "Touchez longuement la couverture, en haut, pour la changer ou la déplacer."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Laissez un contact choisir les photos qu'il aime"
+    }
+  ],
+  "questions": []
+}

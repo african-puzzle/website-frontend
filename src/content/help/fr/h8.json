@@ -1,0 +1,70 @@
+{
+  "code": "H8",
+  "built": true,
+  "title": "Ajouter des photos, des notes et des fichiers",
+  "slug": "ajouter-du-contenu",
+  "lead": "Un Programme garde vos photos, vos notes et vos fichiers au même endroit.",
+  "recordingTask": "ajouter des photos et une note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Ajouter des photos et une note écrite",
+      "steps": [
+        {
+          "text": "Dans le Programme, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Galerie**. Choisissez deux photos, puis confirmez."
+        },
+        {
+          "text": "Touchez encore le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Texte**."
+        },
+        {
+          "text": "Écrivez votre note, puis touchez **OK**."
+        }
+      ],
+      "result": "Le Programme a une ligne de photos et une ligne de notes."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Le bouton jaune propose aussi **Vocale** et **Fichier**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Touchez un fichier pour l'ouvrir. Touchez une photo ou une vidéo pour la voir en grand."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Touchez **Prix** pour écrire le prix de votre travail."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Pour changer le nom, touchez les trois points, en haut. Puis touchez **Renommer**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Enregistrer une note vocale"
+    },
+    {
+      "page": "H11",
+      "line": "Choisir la photo de couverture"
+    },
+    {
+      "page": "H15",
+      "line": "Enregistrer des mesures"
+    }
+  ],
+  "questions": []
+}

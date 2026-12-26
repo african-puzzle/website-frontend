@@ -1,0 +1,8 @@
+---
+import HelpPage from '../../../components/help/HelpPage.astro';
+import { helpPaths } from '../../../lib/help';
+
+export const getStaticPaths = () => helpPaths('en');
+---
+
+<HelpPage lang="en" code={Astro.props.code} />

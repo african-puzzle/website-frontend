@@ -1,0 +1,70 @@
+{
+  "code": "H8",
+  "built": true,
+  "title": "Add photos, notes and files",
+  "slug": "add-content",
+  "lead": "A project keeps your photos, notes and files in one place.",
+  "recordingTask": "add photos and a note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Add photos and a written note",
+      "steps": [
+        {
+          "text": "In the project, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Gallery**. Choose two photos, then confirm."
+        },
+        {
+          "text": "Tap the yellow button {yellow} again."
+        },
+        {
+          "text": "Tap **Text**."
+        },
+        {
+          "text": "Write your note, then tap **OK**."
+        }
+      ],
+      "result": "The project has a row of photos and a row of notes."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "The yellow button also offers **Voice** and **File**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Tap a file to open it. Tap a photo or a video to see it bigger."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Tap **Price** to write the price of your work."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "To change the name, tap the three dots at the top. Then tap **Rename**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Record a voice note"
+    },
+    {
+      "page": "H11",
+      "line": "Choose the cover photo"
+    },
+    {
+      "page": "H15",
+      "line": "Save measurements"
+    }
+  ],
+  "questions": []
+}

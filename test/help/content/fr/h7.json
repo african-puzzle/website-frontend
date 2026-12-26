@@ -1,0 +1,51 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Programmes",
+  "slug": "programmes",
+  "lead": "Voici votre liste de programmes. Chaque programme suit un projet pour un contact.",
+  "recordingTask": "créer un Programme",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer un Programme",
+      "steps": [
+        {
+          "text": "Touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Choisissez un contact, ou continuez sans contact."
+        },
+        {
+          "text": "Ajoutez une photo ou une note vocale."
+        }
+      ],
+      "result": "Le nouveau Programme est dans **Brouillons**."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Ajouter du contenu à un Programme"
+    },
+    {
+      "page": "H9",
+      "line": "Enregistrer et écouter"
+    },
+    {
+      "page": "H10",
+      "line": "Importer une note vocale"
+    },
+    {
+      "page": "H11",
+      "line": "Choisir et recadrer la couverture"
+    },
+    {
+      "page": "H12",
+      "line": "Classer un Programme terminé"
+    }
+  ],
+  "questions": []
+}

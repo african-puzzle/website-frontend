@@ -1,0 +1,55 @@
+{
+  "code": "H15",
+  "built": true,
+  "title": "Measurements",
+  "slug": "measurements",
+  "lead": "Dis na di measurements wey you save for dis contact.",
+  "recordingTask": "change one measurement",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Change one measurement",
+      "steps": [
+        {
+          "text": "For **Contacts**, tap di photo of di contact."
+        },
+        {
+          "text": "Tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Sizes**."
+        },
+        {
+          "text": "Tap one measurement."
+        },
+        {
+          "text": "Drag di ruler reach di correct value."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "Di new value don save."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Measurements dey only for some work, for example tailor or shoemaker."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "One project fit also get im own measurements."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Open di profile of one contact"
+    }
+  ],
+  "questions": []
+}

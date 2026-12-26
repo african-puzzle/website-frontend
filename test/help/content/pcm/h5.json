@@ -1,0 +1,35 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Appointments",
+  "slug": "appointments",
+  "lead": "Every date with contact dey here, with im reminders.",
+  "recordingTask": "make appointment",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make appointment",
+      "steps": [
+        {
+          "text": "Tap di yellow button {yellow}."
+        },
+        {
+          "text": "Choose one contact."
+        },
+        {
+          "text": "Choose di day and time, den tap **Save**."
+        }
+      ],
+      "result": "Di appointment go show for di list of dat day."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choose when di phone go remind you"
+    }
+  ],
+  "questions": []
+}

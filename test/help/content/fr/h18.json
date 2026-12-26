@@ -1,0 +1,51 @@
+{
+  "code": "H18",
+  "built": true,
+  "title": "Un problème ?",
+  "slug": "problemes",
+  "lead": "Trouvez votre problème dans la liste. Touchez-le pour voir la réponse.",
+  "recordingTask": "l'icône d'aide",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "L'aide dans l'application",
+      "body": "Touchez l'icône du haut-parleur en haut d'une page. L'application vous dit à quoi sert la page."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": [
+    {
+      "question": "Le code n'est pas arrivé",
+      "answer": "Sur l'écran du code, touchez l'option pour renvoyer le code. Elle est sous le code.",
+      "page": "H16"
+    },
+    {
+      "question": "Je ne vois pas le bouton du menu",
+      "answer": "Le bouton du menu est seulement sur les 4 onglets.",
+      "page": ""
+    },
+    {
+      "question": "Mon Programme est dans Passés",
+      "answer": "Un Programme terminé passe dans **Passés**.",
+      "page": "H7"
+    },
+    {
+      "question": "Quelle est la durée d'une note vocale ?",
+      "answer": "Une note vocale peut durer 1 minute.",
+      "page": "H9"
+    },
+    {
+      "question": "Je veux une copie de mes données",
+      "answer": "Vous pouvez télécharger vos données dans les réglages.",
+      "page": "H17"
+    },
+    {
+      "question": "Je veux supprimer mon compte",
+      "answer": "Vous pouvez supprimer votre compte dans les réglages.",
+      "page": "H17"
+    }
+  ]
+}

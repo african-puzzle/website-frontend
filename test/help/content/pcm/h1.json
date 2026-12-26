@@ -1,0 +1,44 @@
+{
+  "code": "H1",
+  "built": true,
+  "title": "How it works",
+  "slug": "",
+  "lead": "Learn how to use di app. Each page get short video and di steps.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [],
+  "tiles": [
+    {
+      "page": "H3",
+      "line": "Show your work"
+    },
+    {
+      "page": "H5",
+      "line": "Dates and reminders"
+    },
+    {
+      "page": "H7",
+      "line": "Photos and voice notes"
+    },
+    {
+      "page": "H13",
+      "line": "People and measurements"
+    }
+  ],
+  "links": [
+    {
+      "page": "H16",
+      "line": ""
+    },
+    {
+      "page": "H17",
+      "line": ""
+    },
+    {
+      "page": "H18",
+      "line": "Answer for di problems wey people get plenty"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,52 @@
+{
+  "code": "H11",
+  "built": true,
+  "title": "Cover photo of a project",
+  "slug": "cover-photo",
+  "lead": "The cover photo helps you find your project quickly.",
+  "recordingTask": "change the cover",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Change and resize the cover",
+      "steps": [
+        {
+          "text": "In the project, press and hold the cover at the top."
+        },
+        {
+          "text": "Choose another photo of the project."
+        },
+        {
+          "text": "Press and hold the cover again."
+        },
+        {
+          "text": "Tap **Resize**, then slide the photo."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "You see the new cover, the way you want it."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "With two fingers, you can also make the photo larger."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "In the same window, you can also tap **Photo** or **Gallery**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add photos to a project"
+    }
+  ],
+  "questions": []
+}

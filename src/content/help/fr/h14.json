@@ -1,0 +1,57 @@
+{
+  "code": "H14",
+  "built": true,
+  "title": "Profil d'un contact",
+  "slug": "profil-du-contact",
+  "lead": "Voici le profil du contact.",
+  "recordingTask": "ouvrir un profil",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Ouvrir le profil et les Programmes d'un contact",
+      "steps": [
+        {
+          "text": "Dans **Contacts**, touchez la photo du contact."
+        },
+        {
+          "text": "Sous son nom, touchez l'icône des Programmes."
+        }
+      ],
+      "result": "Le profil montre seulement les Programmes de ce contact."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Les autres icônes montrent ses rendez-vous, ses photos, ses notes et ses photos aimées."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Les icônes s'affichent si le contact a deux sortes de contenu ou plus. Sans icônes, la liste montre déjà tout. Le bouton **+** montre les autres icônes."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Pour changer ses informations, touchez les trois points, en haut. Puis touchez **Modifier**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Dans le profil, touchez son numéro pour l'appeler ou lui écrire."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H15",
+      "line": "Enregistrer les mesures d'un contact"
+    },
+    {
+      "page": "H4",
+      "line": "Présenter un album à ce contact"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,52 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Appointments",
+  "slug": "appointments",
+  "lead": "Dis na your appointments.",
+  "recordingTask": "make one appointment",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make one appointment",
+      "steps": [
+        {
+          "text": "For **Rendez-vous**, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Choose di day, den **Morning**, **Afternoon** or **Evening**."
+        },
+        {
+          "text": "Tap **OK**."
+        },
+        {
+          "text": "Tap **Contacts**{no icon}, den choose di contact."
+        },
+        {
+          "text": "Choose di project."
+        }
+      ],
+      "result": "Di appointment dey for di list."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Di contact never dey for your contacts? Tap **New Contact**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You never get project? Tap di yellow button {yellow}, near **Make new**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choose when di app go remind you of one appointment"
+    }
+  ],
+  "questions": []
+}

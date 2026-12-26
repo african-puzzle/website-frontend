@@ -1,0 +1,21 @@
+---
+import { tabIcon } from '../../lib/help';
+
+interface Props {
+  href: string;
+  code?: string; // the page of the link: a tab page has its icon before the title
+  title: string;
+  line?: string;
+  start?: boolean; // the light purple row "New here?"
+}
+
+const { href, code = '', title, line, start } = Astro.props;
+---
+
+<a class:list={['help-row', start && 'help-row-new']} href={href}>
+  <span class="help-row-text">
+    <span class="help-row-title"><Fragment set:html={tabIcon(code)} />{title}</span>
+    {line && <span class="help-row-line">{line}</span>}
+  </span>
+  <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+</a>

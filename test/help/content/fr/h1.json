@@ -1,0 +1,44 @@
+{
+  "code": "H1",
+  "built": true,
+  "title": "Comment ça marche",
+  "slug": "",
+  "lead": "Apprenez à utiliser l'application. Chaque page a une courte vidéo et les étapes.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [],
+  "tiles": [
+    {
+      "page": "H3",
+      "line": "Montrez votre travail"
+    },
+    {
+      "page": "H5",
+      "line": "Dates et rappels"
+    },
+    {
+      "page": "H7",
+      "line": "Photos et notes vocales"
+    },
+    {
+      "page": "H13",
+      "line": "Personnes et mensurations"
+    }
+  ],
+  "links": [
+    {
+      "page": "H16",
+      "line": ""
+    },
+    {
+      "page": "H17",
+      "line": ""
+    },
+    {
+      "page": "H18",
+      "line": "Réponses aux problèmes fréquents"
+    }
+  ],
+  "questions": []
+}

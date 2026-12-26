@@ -1,0 +1,25 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Create account and log in",
+  "slug": "account",
+  "lead": "You dey use your account to log in.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Voice note fit be 1 minute long."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "If you delete your account, everything inside go delete. You no fit get am back."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": []
+}

@@ -1,0 +1,44 @@
+{
+  "code": "H1",
+  "built": true,
+  "title": "Comment ça marche",
+  "slug": "",
+  "lead": "Choisissez un onglet de l'application. Chaque page montre une tâche, étape par étape.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [],
+  "tiles": [
+    {
+      "page": "H3",
+      "line": "Grouper et montrer vos photos"
+    },
+    {
+      "page": "H5",
+      "line": "Vos rendez-vous et leurs rappels"
+    },
+    {
+      "page": "H7",
+      "line": "Photos, notes vocales et fichiers d'un travail"
+    },
+    {
+      "page": "H13",
+      "line": "Vos contacts, leurs Programmes et leurs rendez-vous"
+    }
+  ],
+  "links": [
+    {
+      "page": "H16",
+      "line": "S'inscrire et se connecter"
+    },
+    {
+      "page": "H17",
+      "line": "Thème, sécurité et vos données"
+    },
+    {
+      "page": "H18",
+      "line": "Réponses aux problèmes fréquents"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,61 @@
+{
+  "code": "H18",
+  "built": true,
+  "title": "Problems",
+  "slug": "problems",
+  "lead": "Find your problem for di list. Tap am to see di answer.",
+  "recordingTask": "open di help of one screen",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Help inside di app",
+      "body": "For top of di screen, tap di icon of one person wey dey talk. Read di help, or listen to am."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": [
+    {
+      "question": "Di code no reach me",
+      "answer": "For di code screen, wait make di countdown finish. Den tap di option to send di code again.",
+      "page": "H16"
+    },
+    {
+      "question": "I no see di menu button",
+      "answer": "Di menu button get three lines. E dey for top left. You go see am for di 4 tabs: Album, Rendez-vous, Projects and Contacts.",
+      "page": ""
+    },
+    {
+      "question": "My project dey for di red tab",
+      "answer": "Im date don pass. You fit mark am as money wey enter or money wey comot.",
+      "page": "H12"
+    },
+    {
+      "question": "My voice note dey stop by imself",
+      "answer": "One voice note no fit pass 1 minute.",
+      "page": "H9"
+    },
+    {
+      "question": "Di app dey ask for PIN code",
+      "answer": "E dey ask for dis code before **Transactions**. Di first time, you go create dis code. If you forget am, tap **You forget PIN?**.",
+      "page": "H12"
+    },
+    {
+      "question": "Reminder no dey reach me",
+      "answer": "Allow notification for di app for di Settings of your phone.",
+      "page": "H6"
+    },
+    {
+      "question": "I want copy of my data",
+      "answer": "For di menu, tap your name. For your account, you fit download your data.",
+      "page": "H17"
+    },
+    {
+      "question": "I want delete my account",
+      "answer": "For di menu, tap your name. Your account get **Delete account**.",
+      "page": "H17"
+    }
+  ]
+}

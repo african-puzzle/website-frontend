@@ -1,0 +1,44 @@
+{
+  "code": "H1",
+  "built": true,
+  "title": "How it works",
+  "slug": "",
+  "lead": "Choose a tab of the app. Each page shows one task, step by step.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [],
+  "tiles": [
+    {
+      "page": "H3",
+      "line": "Group and show your photos"
+    },
+    {
+      "page": "H5",
+      "line": "Your appointments and their reminders"
+    },
+    {
+      "page": "H7",
+      "line": "Photos, voice notes and files of one job"
+    },
+    {
+      "page": "H13",
+      "line": "Your contacts, their projects and their appointments"
+    }
+  ],
+  "links": [
+    {
+      "page": "H16",
+      "line": "Sign up and log in"
+    },
+    {
+      "page": "H17",
+      "line": "Theme, security and your data"
+    },
+    {
+      "page": "H18",
+      "line": "Answers to common problems"
+    }
+  ],
+  "questions": []
+}

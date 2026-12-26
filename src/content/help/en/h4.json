@@ -1,0 +1,64 @@
+{
+  "code": "H4",
+  "built": true,
+  "title": "Present an album to a contact",
+  "slug": "show-album",
+  "lead": "You can present your albums to your contacts.",
+  "recordingTask": "present an album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Present an album to a contact",
+      "steps": [
+        {
+          "text": "In **Album**, tap **Link a contact**."
+        },
+        {
+          "text": "Choose the contact, then tap **OK**."
+        },
+        {
+          "text": "Tap **Start**, then give the phone to the contact."
+        },
+        {
+          "text": "The contact taps a photo, then the heart."
+        },
+        {
+          "text": "Take back the phone. Tap **End**, then **End the session**."
+        },
+        {
+          "text": "In **Contacts**, tap the photo of the contact."
+        }
+      ],
+      "result": "Their profile shows the photos that this contact liked."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You can also keep the phone. Tap **I'll keep my phone**. The photos that you like then go to this contact."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Is a photo still open? Close it to see **End**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "In the profile, tap a liked photo to see it full screen."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Open the profile of a contact"
+    },
+    {
+      "page": "H3",
+      "line": "Group your photos"
+    }
+  ],
+  "questions": []
+}

@@ -19,7 +19,7 @@ export default defineConfig({
 
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/checkout') && !page.includes('/invite'),
+      filter: (page) => !['/checkout', '/invite', '/how-it-works', '/comment-ca-marche'].some((p) => page.includes(p)),
       i18n: {
         defaultLocale: 'fr',
         locales: {

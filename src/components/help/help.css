@@ -1,0 +1,758 @@
+/* Help pages only. Colours and corners: the --theme-help-* tokens in global.css. */
+.help {
+  background: var(--theme-help-bg);
+  color: var(--theme-help-text);
+}
+.help main {
+  font-size: 1.0625rem;
+  line-height: calc(26 / 17);
+}
+/* Large text sizes: a long word breaks before it leaves the screen. */
+.help main {
+  overflow-wrap: break-word;
+}
+.help main p {
+  min-width: 0;
+}
+.help-width {
+  width: 100%;
+  max-width: var(--theme-help-width);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+.help main h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: calc(28 / 20);
+  color: var(--theme-help-brand);
+  margin: 24px 0 8px;
+}
+.help main :is(a, button, summary):focus-visible {
+  outline: 3px solid var(--theme-help-brand);
+  outline-offset: 2px;
+}
+/* Yellow on the purple head and on the black full screen. Two rules: a browser that does not know
+   :fullscreen drops only the second one. */
+.help main .help-head :is(a, summary):focus-visible {
+  outline-color: var(--theme-help-yellow);
+}
+.help main .help-rec:fullscreen :is(a, button):focus-visible {
+  outline-color: var(--theme-help-yellow);
+}
+/* The language list and the loading card keep the page colour. The list ring stays inside the list. */
+.help main .help-lang ul a:focus-visible {
+  outline-color: var(--theme-help-brand);
+  outline-offset: -3px;
+}
+.help main .help-rec:fullscreen .help-card :is(a, button):focus-visible {
+  outline-color: var(--theme-help-brand);
+}
+.help main [hidden] {
+  display: none !important;
+}
+.help-icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Help head */
+.help-head {
+  background: linear-gradient(var(--theme-help-head-from), var(--theme-help-head-to));
+  color: var(--theme-help-on-head);
+  padding: 4px 0 14px;
+}
+.help-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+.help-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  padding-right: 8px;
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  font-weight: 600;
+}
+.help-back-arrow {
+  margin-left: -6px;
+}
+.help-lang {
+  position: relative;
+  margin-left: auto;
+}
+.help-lang summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--theme-help-on-head-line);
+  border-radius: 4px;
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  list-style: none;
+  cursor: pointer;
+}
+.help-lang summary::-webkit-details-marker,
+.help-questions summary::-webkit-details-marker {
+  display: none;
+}
+.help-lang ul {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 10;
+  min-width: 100%;
+  background: var(--theme-help-bg);
+  color: var(--theme-help-text);
+  border: 1px solid var(--theme-help-line);
+  border-radius: 4px;
+  box-shadow: 0 4px 12px var(--theme-help-shadow);
+}
+.help-lang li a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  white-space: nowrap;
+}
+.help-lang a[aria-current] {
+  font-weight: 600;
+  color: var(--theme-help-brand);
+}
+.help-head h1 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: calc(30 / 24);
+  margin-top: 2px;
+}
+
+.help-lead {
+  margin-block: 12px;
+}
+
+/* Recording card */
+.help-card {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--theme-help-line);
+  border-radius: var(--theme-help-card-radius);
+  background: var(--theme-help-surface);
+}
+.help-poster {
+  width: 96px;
+  height: 213px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--theme-help-line);
+}
+.help-card-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  /* With a large text size, the text goes below the picture. */
+  min-width: 8rem;
+}
+.help-card-title {
+  font-weight: 600;
+  color: var(--theme-help-brand);
+}
+.help-card-meta {
+  font-size: 1rem;
+  line-height: calc(23 / 16);
+  color: var(--theme-help-muted);
+  margin-top: 4px;
+}
+.help-card-text .help-btn {
+  margin-top: auto;
+}
+/* A tap on any part of the card starts the recording. */
+.help-rec-go::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.help-progress {
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 9999px;
+  overflow: hidden;
+  background: var(--theme-help-line);
+}
+.help-progress::-webkit-progress-bar {
+  background: var(--theme-help-line);
+}
+.help-progress::-webkit-progress-value {
+  background: var(--theme-help-prim);
+}
+.help-progress::-moz-progress-bar {
+  background: var(--theme-help-prim);
+}
+.help-card-error {
+  flex-direction: column;
+  gap: 0;
+  background: var(--theme-help-care);
+  border-color: var(--theme-help-care);
+}
+.help-card-error .help-card-title {
+  color: var(--theme-help-care-text);
+}
+.help-card-error .help-card-meta {
+  color: var(--theme-help-text);
+}
+.help-card-error .help-btn {
+  margin-top: 12px;
+}
+
+.help-player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.help-player video {
+  max-width: 100%;
+  max-height: 80vh;
+  aspect-ratio: 540 / 1200;
+  height: 80vh;
+  background: var(--theme-help-player-bg);
+}
+.help-player video:fullscreen {
+  height: 100%;
+  max-height: none;
+  width: 100%;
+  object-fit: contain;
+}
+.help-player .help-btn {
+  align-self: stretch;
+}
+/* While the file loads, the video is in the page but out of view. */
+.help-player-waiting {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.help-rec-close .help-icon {
+  display: none;
+}
+/* Full screen of the recording block: the loading card, then the video fitted to the height. */
+.help-rec:fullscreen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background: var(--theme-help-player-bg);
+}
+.help-rec:fullscreen > .help-card {
+  width: 100%;
+  max-width: 420px;
+}
+.help-rec:fullscreen .help-player:not(.help-player-waiting) {
+  position: absolute;
+  inset: 0;
+  justify-content: center;
+}
+.help-rec:fullscreen .help-player video {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+/* The close button in full screen: a round cross at the top right. */
+.help-rec:fullscreen .help-rec-close {
+  position: absolute;
+  top: 8px;
+  right: 6px;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--theme-help-player-bg);
+  color: var(--theme-help-on-head);
+}
+.help-rec:fullscreen .help-rec-close span {
+  display: none;
+}
+.help-rec:fullscreen .help-rec-close .help-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  fill: none;
+}
+
+/* Buttons */
+.help-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1.5px solid var(--theme-help-btn);
+  border-radius: var(--theme-help-btn-radius);
+  background: var(--theme-help-btn);
+  color: var(--theme-help-on-prim);
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: var(--theme-help-btn-case);
+  text-align: center;
+  cursor: pointer;
+}
+.help-btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: currentColor;
+}
+.help-btn-line {
+  background: transparent;
+  border-color: var(--theme-help-brand);
+  color: var(--theme-help-brand);
+}
+
+/* Steps */
+.help-steps li,
+.help-result {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--theme-help-line);
+}
+.help-result {
+  border-bottom: 0;
+}
+.help-steps:not(:has(+ .help-result)) li:last-child {
+  border-bottom: 0;
+}
+.help-num {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-top: -0.125rem;
+  border: 2px solid var(--theme-help-prim);
+  border-radius: 9999px;
+  background: var(--theme-help-prim);
+  color: var(--theme-help-on-prim);
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  font-weight: 600;
+}
+.help-result .help-num {
+  background: transparent;
+  border-color: var(--theme-help-brand);
+  color: var(--theme-help-brand);
+}
+.help-num svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.help-result p {
+  font-weight: 600;
+}
+.help-lbl {
+  font-weight: 600;
+  color: var(--theme-help-brand);
+}
+.help-keep {
+  white-space: nowrap;
+}
+/* The yellow button: its centre is on the middle of the letters, and it does not make the line taller. */
+.help-fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-block: -4px;
+  vertical-align: middle;
+  position: relative;
+  top: -2px;
+  border-radius: 9999px;
+  background: var(--theme-help-yellow);
+  color: var(--theme-help-on-yellow);
+  box-shadow: 0 1px 3px var(--theme-help-shadow);
+}
+.help-fab svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+/* The icon of a tab before its name: it scales with the text and does not make the line taller. */
+.help-tab-icon {
+  display: inline-flex;
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+  margin-block: -0.2em;
+  margin-right: 0.25em;
+  vertical-align: middle;
+  position: relative;
+  top: -0.1em;
+}
+.help-tab-icon svg {
+  width: 100%;
+  height: 100%;
+}
+/* In a button or a link that is a row, the row sets the place and the space. */
+.help-chips a > .help-tab-icon,
+.help-back > .help-tab-icon,
+.help-questions details > a > .help-tab-icon {
+  margin: 0;
+  top: 0;
+}
+.help-chips a,
+.help-questions details > a {
+  gap: 6px;
+}
+.help-back > .help-tab-icon {
+  margin-right: 4px;
+}
+.help-chips a > .help-tab-icon {
+  width: 1.25em;
+  height: 1.25em;
+}
+/* "em" here is the text size of the browser: with a large text size, a long name can leave its icon. */
+@media (min-width: 20em) {
+  .help-tab-name {
+    white-space: nowrap;
+  }
+}
+
+/* Link row */
+.help-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 8px 8px 12px;
+  margin-bottom: 8px;
+  border: 1px solid var(--theme-help-line);
+  border-radius: 4px;
+  color: var(--theme-help-brand);
+}
+.help-row-text {
+  flex: 1;
+  min-width: 0;
+}
+.help-row-title {
+  display: block;
+  font-weight: 600;
+  color: var(--theme-help-brand);
+}
+.help-row-line {
+  display: block;
+  font-size: 1rem;
+  line-height: calc(22 / 16);
+  color: var(--theme-help-muted);
+}
+.help-row-new {
+  background: var(--theme-help-lilac);
+  border-color: var(--theme-help-lilac);
+}
+.help-row-new .help-row-line {
+  color: var(--theme-help-text);
+}
+/* Text blocks in a row with no heading, such as the list of settings. */
+.help main .help-text + .help-text {
+  margin-top: 12px;
+}
+.help-gap {
+  margin-top: 16px;
+}
+
+/* Note */
+.help-note {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--theme-help-note);
+}
+.help-note-title {
+  font-weight: 600;
+}
+.help-note-care {
+  background: var(--theme-help-care);
+}
+.help-note-care .help-note-title {
+  color: var(--theme-help-care-text);
+}
+
+/* Tab tiles: 4 large on the start page, 3 small on a tab page */
+.help-tiles {
+  display: grid;
+  /* 2 tiles in a row on a phone, 1 with a large text size. */
+  grid-template-columns: repeat(auto-fit, minmax(max(min(100%, 8.5rem), calc(50% - 4px)), 1fr));
+  gap: 8px;
+}
+.help-tiles a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-height: 96px;
+  padding: 12px;
+  border: 1px solid var(--theme-help-line);
+  border-radius: var(--theme-help-card-radius);
+  overflow-wrap: anywhere;
+}
+.help-tile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--theme-help-lilac);
+  color: var(--theme-help-brand);
+}
+.help-tile-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.help-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  background: var(--theme-help-surface);
+}
+.help-chips li {
+  flex: 1 1 auto;
+  display: flex;
+}
+.help-chips a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 1px solid var(--theme-help-line);
+  border-radius: 4px;
+  background: var(--theme-help-bg);
+  color: var(--theme-help-brand);
+  font-size: 1rem;
+  line-height: calc(26 / 16);
+  font-weight: 600;
+}
+
+/* Question row */
+.help-questions details {
+  border-bottom: 1px solid var(--theme-help-line);
+}
+.help-questions summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 6px 0;
+  font-weight: 600;
+  color: var(--theme-help-brand);
+  list-style: none;
+  cursor: pointer;
+}
+.help-questions details[open] summary svg {
+  transform: rotate(180deg);
+}
+.help-questions details > p {
+  padding-bottom: 4px;
+}
+.help-questions details > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--theme-help-brand);
+  text-decoration: underline;
+}
+
+/* Still stuck: full width of the screen on a phone */
+.help-stuck {
+  margin: 28px -16px 0;
+  padding: 16px 16px 20px;
+  background: var(--theme-help-surface);
+  border-top: 1px solid var(--theme-help-line);
+}
+.help main .help-stuck h2 {
+  margin: 0;
+}
+.help-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.help-buttons .help-btn {
+  flex: 1 1 140px;
+}
+/* One line on a phone. "em" here is the text size of the browser: with a large text size a label can take 2 lines. */
+@media (min-width: 20em) and (max-width: 767px) {
+  .help-buttons .help-btn {
+    white-space: nowrap;
+  }
+}
+
+.help-answers > .help-aside {
+  margin-top: 12px;
+}
+
+/* Phone: less empty space above step 1, so that it shows on the first screen with a recording. */
+@media (max-width: 767.98px) {
+  .help-head {
+    padding-block: 0 8px;
+  }
+  .help-lead {
+    margin-block: 4px;
+  }
+  .help-main > h2:first-of-type {
+    margin-block: 8px 4px;
+  }
+}
+
+/* Wide layout */
+@media (min-width: 768px) {
+  .help-head .help-width,
+  .help-body {
+    max-width: calc(var(--theme-help-width) + 32px);
+  }
+  .help-stuck {
+    margin-inline: 0;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    border: 1px solid var(--theme-help-line);
+  }
+  .help-buttons .help-btn {
+    flex: 0 1 240px;
+  }
+  /* Start page */
+  .help-start {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    column-gap: 24px;
+    align-items: start;
+  }
+  .help-start > .help-intro,
+  .help-start > .help-tabs {
+    grid-column: 1 / -1;
+  }
+  .help-start > .help-stuck {
+    margin-top: 24px;
+  }
+  /* 4 tiles in a row, fewer with a large text size. */
+  .help-start .help-tiles {
+    grid-template-columns: repeat(auto-fit, minmax(max(min(100%, 8.5rem), calc(25% - 6px)), 1fr));
+  }
+  /* Tab, task and answers pages: text at the left, the recording at the right, in view */
+  .help-has-rec {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 32px;
+  }
+  .help-has-rec > .help-intro,
+  .help-has-rec > .help-main {
+    grid-column: 1;
+    min-width: 0;
+  }
+  .help-has-rec > .help-aside {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    position: sticky;
+    top: 16px;
+    align-self: start;
+    margin-top: 12px;
+  }
+  .help-has-rec > .help-stuck {
+    grid-column: 1 / -1;
+  }
+  .help-has-rec > .help-main {
+    grid-row: 2;
+  }
+  .help-has-rec > .help-intro {
+    grid-row: 1;
+  }
+  .help-answers > .help-intro,
+  .help-answers > .help-main {
+    max-width: 640px;
+  }
+  /* 640 + 20 + 300 = 960 */
+  .help-answers.help-has-rec {
+    column-gap: 20px;
+  }
+  .help-aside .help-rec:not(:fullscreen) .help-card:not(.help-card-error) {
+    flex-direction: column;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .help-aside .help-rec:not(:fullscreen) .help-card-text .help-btn {
+    margin-top: 12px;
+  }
+  /* Title and button above the poster: they show on the first screen. */
+  .help-aside .help-rec:not(:fullscreen) .help-poster {
+    order: 1;
+    width: 300px;
+    height: 667px;
+  }
+  .help-aside .help-rec:not(:fullscreen) .help-player video {
+    width: 300px;
+    height: 667px;
+    max-height: none;
+  }
+}
+/* A wide but low screen: the video and its Close button stay in view. */
+@media (min-width: 768px) and (max-height: 739px) {
+  .help-aside .help-rec:not(:fullscreen) .help-player video {
+    width: 36vh;
+    height: 80vh;
+  }
+}

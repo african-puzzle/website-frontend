@@ -1,0 +1,57 @@
+{
+  "code": "H14",
+  "built": true,
+  "title": "Contact profile",
+  "slug": "contact-profile",
+  "lead": "Dis na di contact profile.",
+  "recordingTask": "open one profile",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Open di profile and di projects of one contact",
+      "steps": [
+        {
+          "text": "For **Contacts**, tap di photo of di contact."
+        },
+        {
+          "text": "Under im name, tap di projects icon."
+        }
+      ],
+      "result": "Di profile dey show only di projects of dis contact."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Di other icons dey show im appointments, photos, notes and di photos wey e like."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Di icons go show if di contact get two kinds of content or more. If icon no dey, di list don show everything. Di **+** button dey show di other icons."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "To change im details, tap di three dots for top. Den tap **Edit**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "For di profile, tap im number to call am or send am message."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H15",
+      "line": "Save di measurements of one contact"
+    },
+    {
+      "page": "H4",
+      "line": "Show one album to dis contact"
+    }
+  ],
+  "questions": []
+}

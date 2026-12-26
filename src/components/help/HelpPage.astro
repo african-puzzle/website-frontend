@@ -1,0 +1,128 @@
+---
+// The 4 templates: start page, tab page, task page, answers page.
+import HelpLayout from '../../layouts/HelpLayout.astro';
+import HelpHead from './HelpHead.astro';
+import LinkRow from './LinkRow.astro';
+import RecordingCard from './RecordingCard.astro';
+import Questions from './Questions.astro';
+import Tasks from './Tasks.astro';
+import { t } from '../../i18n/utils';
+import { TABS, helpSite, recordingFor, rich, tabIcon, template, type HelpLang } from '../../lib/help';
+import { TAB_ICONS } from '../../lib/help-icons';
+
+interface Props {
+  lang: HelpLang;
+  code: string;
+}
+
+const { lang, code } = Astro.props;
+const site = await helpSite(lang);
+const page = site.pages.get(code)!;
+const type = template(code);
+const recording = type === 'start' ? undefined : recordingFor(code, lang);
+const titleOf = (c: string) => site.pages.get(c)?.title ?? c;
+// A page with "built": false has no address yet: its tile, link row and question link are left out.
+const isBuilt = (c: string) => site.pages.get(c)?.built === true;
+const tiles = page.tiles.filter((x) => isBuilt(x.page));
+const links = page.links.filter((x) => isBuilt(x.page));
+const notes = { note: t(lang, 'help.good_to_know'), care: t(lang, 'help.careful'), text: '' };
+const linksHeading =
+  page.linksHeading ||
+  (type === 'start' ? t(lang, 'help.more_help')
+  : type === 'tab' ? t(lang, 'help.more_in').replace('{tab}', () => page.title)
+  : t(lang, 'help.next'));
+const contactOnly = type === 'start' || type === 'answers';
+// The page description is plain text: no marks, no picture of the yellow button, no icon.
+const plain = (s: string) => s.replace(/\*\*/g, '').replace(/ ?\{(yellow|no icon)\}/g, '').trim();
+---
+
+<HelpLayout title={page.title} description={plain(page.lead) || page.title} lang={lang}>
+  <HelpHead site={site} code={code} />
+  <div class:list={['help-width', 'help-body', `help-${type}`, recording && 'help-has-rec']}>
+    <div class="help-intro">
+      {page.lead && <p class="help-lead" set:html={rich(page.lead)} />}
+      {type === 'start' && (
+        <LinkRow start href={site.url('H2')} title={t(lang, 'help.new_title')} line={t(lang, 'help.new_line')} />
+      )}
+    </div>
+
+    {recording && type !== 'answers' && (
+      <div class="help-aside">
+        <RecordingCard recording={recording} task={page.recordingTask || page.title} lang={lang} />
+      </div>
+    )}
+
+    {type === 'start' && (
+      <div class="help-tabs">
+        <h2>{t(lang, 'help.choose_tab')}</h2>
+        <ul class="help-tiles">
+          {tiles.map((tile) => (
+            <li>
+              <a href={site.url(tile.page)}>
+                <span class="help-tile-icon" aria-hidden="true" set:html={TAB_ICONS[tile.page]} />
+                <span class="help-row-title">{titleOf(tile.page)}</span>
+                <span class="help-row-line">{tile.line}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    <div class="help-main">
+      <Tasks tasks={page.tasks} />
+      {/* After the steps, so that step 1 is on the first screen of a phone. */}
+      <Questions questions={page.questions} site={site} class={page.tasks.length ? 'help-gap' : undefined} />
+
+      {page.blocks.map((b) =>
+        b.kind === 'text' ? (
+          <>
+            {b.heading && <h2>{b.heading}</h2>}
+            <p class="help-text" set:html={rich(b.body)} />
+          </>
+        ) : (
+          <div class:list={['help-note', b.kind === 'care' && 'help-note-care']}>
+            <p class="help-note-title">{b.heading || notes[b.kind]}</p>
+            <p set:html={rich(b.body)} />
+          </div>
+        ),
+      )}
+
+      {links.length > 0 && (
+        <>
+          <h2>{linksHeading}</h2>
+          {links.map((l) => <LinkRow href={site.url(l.page)} code={l.page} title={titleOf(l.page)} line={l.line} />)}
+        </>
+      )}
+
+      {type === 'tab' && (
+        <>
+          <div class="help-gap">
+            <LinkRow start href={site.url('H2')} title={t(lang, 'help.new_title')} line={t(lang, 'help.new_line')} />
+          </div>
+          <h2>{t(lang, 'help.other_tabs')}</h2>
+          <ul class="help-chips">
+            {TABS.filter((c) => c !== code).map((c) => (
+              <li><a href={site.url(c)}><Fragment set:html={tabIcon(c)} />{titleOf(c)}</a></li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+
+    {recording && type === 'answers' && (
+      <div class="help-aside">
+        <RecordingCard recording={recording} task={page.recordingTask || page.title} lang={lang} />
+      </div>
+    )}
+
+    <div class="help-stuck">
+      <h2>{t(lang, 'help.stuck_title')}</h2>
+      <p>{t(lang, contactOnly ? 'help.stuck_short' : 'help.stuck_text')}</p>
+      <div class="help-buttons">
+        {!contactOnly && <a class="help-btn help-btn-line" href={site.url('H18')}>{t(lang, 'help.problems')}</a>}
+        <a class="help-btn" href={`/${lang}/contact/`}>{t(lang, 'help.contact')}</a>
+      </div>
+    </div>
+  </div>
+</HelpLayout>

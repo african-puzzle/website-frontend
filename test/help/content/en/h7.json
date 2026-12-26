@@ -1,0 +1,51 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Projects",
+  "slug": "projects",
+  "lead": "This is your projects list. Each project tracks work for a contact.",
+  "recordingTask": "make a project",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make a project",
+      "steps": [
+        {
+          "text": "Tap the yellow button {yellow}."
+        },
+        {
+          "text": "Choose a contact, or go on with no contact."
+        },
+        {
+          "text": "Add a photo or a voice note."
+        }
+      ],
+      "result": "The new project is in **Drafts**."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Put content in a project"
+    },
+    {
+      "page": "H9",
+      "line": "Record and listen"
+    },
+    {
+      "page": "H10",
+      "line": "Bring a voice note into a project"
+    },
+    {
+      "page": "H11",
+      "line": "Choose and crop the cover"
+    },
+    {
+      "page": "H12",
+      "line": "Save a done project"
+    }
+  ],
+  "questions": []
+}

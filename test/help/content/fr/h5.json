@@ -1,0 +1,35 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Rendez-vous",
+  "slug": "rendez-vous",
+  "lead": "Chaque date avec un contact est ici, avec ses rappels.",
+  "recordingTask": "créer un rendez-vous",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer un rendez-vous",
+      "steps": [
+        {
+          "text": "Touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Choisissez un contact."
+        },
+        {
+          "text": "Choisissez le jour et l'heure, puis touchez **Enregistrer**."
+        }
+      ],
+      "result": "Le rendez-vous s'affiche dans la liste de ce jour."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choisir quand le téléphone vous prévient"
+    }
+  ],
+  "questions": []
+}

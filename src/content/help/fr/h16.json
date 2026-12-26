@@ -1,0 +1,71 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Créer votre compte et vous connecter",
+  "slug": "compte",
+  "lead": "Créez votre compte, puis écrivez le code que vous recevez.",
+  "recordingTask": "créer un compte",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer votre compte",
+      "steps": [
+        {
+          "text": "Touchez **S'inscrire**."
+        },
+        {
+          "text": "Choisissez **E-mail**, puis écrivez votre adresse."
+        },
+        {
+          "text": "Écrivez votre prénom et votre nom. Puis touchez **Continuer**."
+        },
+        {
+          "text": "Choisissez votre secteur d'activité, votre langue et votre genre. Cochez la case des conditions."
+        },
+        {
+          "text": "Touchez **Commencer**."
+        },
+        {
+          "text": "Écrivez le code reçu."
+        }
+      ],
+      "result": "Votre compte est créé."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Vous pouvez aussi choisir **SMS** ou **WhatsApp**. Écrivez alors votre numéro de téléphone."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Au premier démarrage, choisissez la langue de l'application. Après la présentation, l'inscription peut s'ouvrir seule."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Pendant l'inscription, l'application peut demander votre position. Elle choisit alors votre pays et votre indicatif. Touchez **OK** pour continuer."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H2",
+      "line": "Créer votre premier Programme"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Le code n'est pas arrivé",
+      "answer": "Attendez la fin du compte à rebours. Puis touchez l'option pour renvoyer le code, sous le code.",
+      "page": ""
+    },
+    {
+      "question": "Comment me connecter de nouveau ?",
+      "answer": "Touchez **Se connecter**. Choisissez le mode, écrivez votre adresse ou votre numéro, puis le code reçu.",
+      "page": ""
+    }
+  ]
+}

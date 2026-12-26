@@ -1,0 +1,64 @@
+{
+  "code": "H4",
+  "built": true,
+  "title": "Show album to contact",
+  "slug": "show-album",
+  "lead": "You fit show your albums to your contacts.",
+  "recordingTask": "show one album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Show one album to one contact",
+      "steps": [
+        {
+          "text": "For **Album**, tap **Link contact**."
+        },
+        {
+          "text": "Choose di contact, den tap **OK**."
+        },
+        {
+          "text": "Tap **Start am**, den give di contact your phone."
+        },
+        {
+          "text": "Di contact go tap one photo, den di heart."
+        },
+        {
+          "text": "Collect your phone back. Tap **End am**, den **End di session**."
+        },
+        {
+          "text": "For **Contacts**, tap di photo of di contact."
+        }
+      ],
+      "result": "Im profile dey show di photos wey dis contact like."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You fit also keep di phone. Tap **I go keep my phone**. Di photos wey you like go enter dis contact profile."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "One photo still dey open? Close am make you see **End am**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "For di profile, tap one photo wey e like to see am for full screen."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Open di profile of one contact"
+    },
+    {
+      "page": "H3",
+      "line": "Group your photos"
+    }
+  ],
+  "questions": []
+}

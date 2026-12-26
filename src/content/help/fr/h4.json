@@ -1,0 +1,64 @@
+{
+  "code": "H4",
+  "built": true,
+  "title": "Présenter un album à un contact",
+  "slug": "presenter-un-album",
+  "lead": "Vous pouvez présenter vos albums à vos contacts.",
+  "recordingTask": "présenter un album",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Présenter un album à un contact",
+      "steps": [
+        {
+          "text": "Dans **Album**, touchez **Lier un contact**."
+        },
+        {
+          "text": "Choisissez le contact, puis touchez **OK**."
+        },
+        {
+          "text": "Touchez **Commencer**, puis donnez le téléphone au contact."
+        },
+        {
+          "text": "Le contact touche une photo, puis le cœur."
+        },
+        {
+          "text": "Reprenez le téléphone. Touchez **Terminer**, puis **Terminer la session**."
+        },
+        {
+          "text": "Dans **Contacts**, touchez la photo du contact."
+        }
+      ],
+      "result": "Son profil montre les photos que ce contact a aimées."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Vous pouvez aussi garder le téléphone. Touchez **Je garde mon téléphone**. Les photos que vous aimez vont alors à ce contact."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Une photo est encore ouverte ? Fermez-la pour voir **Terminer**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Dans le profil, touchez une photo aimée pour l'afficher en plein écran."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Ouvrir le profil d'un contact"
+    },
+    {
+      "page": "H3",
+      "line": "Grouper vos photos"
+    }
+  ],
+  "questions": []
+}

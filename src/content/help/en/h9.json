@@ -1,0 +1,54 @@
+{
+  "code": "H9",
+  "built": true,
+  "title": "Voice notes",
+  "slug": "voice-notes",
+  "lead": "You can listen to voice notes while you look at the photos.",
+  "recordingTask": "record and listen to a note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Record and listen to a voice note",
+      "steps": [
+        {
+          "text": "In the project, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Voice**."
+        },
+        {
+          "text": "Tap the microphone and speak."
+        },
+        {
+          "text": "Tap **Stop**, then **OK**."
+        },
+        {
+          "text": "Tap the note to listen to it."
+        },
+        {
+          "text": "While it plays, tap a photo."
+        }
+      ],
+      "result": "The photo gets bigger, and the note keeps playing."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "A voice note is 1 minute long at most. After 1 minute, the recording stops by itself."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H10",
+      "line": "Import a voice note from WhatsApp"
+    },
+    {
+      "page": "H8",
+      "line": "Add photos and notes"
+    }
+  ],
+  "questions": []
+}

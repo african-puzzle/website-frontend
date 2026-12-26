@@ -1,0 +1,54 @@
+{
+  "code": "H9",
+  "built": true,
+  "title": "Voice notes",
+  "slug": "voice-notes",
+  "lead": "You fit listen to voice notes as you dey look di photos.",
+  "recordingTask": "record and listen to one note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Record and listen to one voice note",
+      "steps": [
+        {
+          "text": "Inside di project, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Voice**."
+        },
+        {
+          "text": "Tap di microphone and talk."
+        },
+        {
+          "text": "Tap **Stop**, den **OK**."
+        },
+        {
+          "text": "Tap di note to listen to am."
+        },
+        {
+          "text": "As e dey play, tap one photo."
+        }
+      ],
+      "result": "Di photo go show big, and di note go continue to play."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "One voice note no fit pass 1 minute. After 1 minute, di recording go stop by imself."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H10",
+      "line": "Bring voice note from WhatsApp"
+    },
+    {
+      "page": "H8",
+      "line": "Add photos and notes"
+    }
+  ],
+  "questions": []
+}

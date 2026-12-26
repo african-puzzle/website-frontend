@@ -1,0 +1,51 @@
+{
+  "code": "H18",
+  "built": true,
+  "title": "Problems",
+  "slug": "problems",
+  "lead": "Find your problem for di list. Tap am make you see di answer.",
+  "recordingTask": "di help icon",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Help inside di app",
+      "body": "Tap di speaker icon for di top of one page. Di app go tell you wetin di page dey for."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": [
+    {
+      "question": "Di code no come",
+      "answer": "For di code screen, tap di option to send di code again. E dey below di code.",
+      "page": "H16"
+    },
+    {
+      "question": "I no see di menu button",
+      "answer": "Di menu button dey for di 4 tabs only.",
+      "page": ""
+    },
+    {
+      "question": "My project dey for Past",
+      "answer": "Finished project go move go **Past**.",
+      "page": "H7"
+    },
+    {
+      "question": "How long voice note fit be?",
+      "answer": "Voice note fit be 1 minute long.",
+      "page": "H9"
+    },
+    {
+      "question": "I want copy of my data",
+      "answer": "You fit download your data for settings.",
+      "page": "H17"
+    },
+    {
+      "question": "I want delete my account",
+      "answer": "You fit delete your account for settings.",
+      "page": "H17"
+    }
+  ]
+}

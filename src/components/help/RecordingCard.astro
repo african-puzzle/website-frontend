@@ -1,0 +1,57 @@
+---
+// One recording. Before the tap the browser loads the poster only: there is no <video> element here.
+// With no JavaScript the button is a normal link to the file.
+import { t } from '../../i18n/utils';
+import { megabytes, type HelpLang, type Recording } from '../../lib/help';
+
+interface Props {
+  recording: Recording;
+  task: string;
+  lang: HelpLang;
+}
+
+const { recording, task, lang } = Astro.props;
+const title = t(lang, 'help.watch_task').replace('{task}', () => task);
+const size = megabytes(recording.bytes, lang);
+---
+
+<div class="help-rec" data-src={recording.file} data-bytes={recording.bytes} data-title={title}>
+  <div class="help-card">
+    <img class="help-poster" src={recording.poster} width="96" height="213" alt="" />
+    <div class="help-card-text">
+      <p class="help-card-title">{title}</p>
+      <p class="help-card-meta help-card-idle">
+        {t(lang, 'help.length').replace('{seconds}', String(recording.seconds))}<br />
+        {t(lang, 'help.size').replace('{mb}', size)}
+      </p>
+      <p
+        class="help-card-meta help-card-loading"
+        data-template={t(lang, 'help.loading').replace('{total}', size)}
+        data-comma={lang === 'fr' ? '' : undefined}
+        hidden
+      >
+      </p>
+      <progress class="help-progress" max="1" value="0" aria-label={title} hidden></progress>
+      <a class="help-btn help-rec-go" href={recording.file} aria-label={title}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>
+        {t(lang, 'help.watch')}
+      </a>
+      <button type="button" class="help-btn help-btn-line help-rec-stop" hidden>{t(lang, 'help.stop')}</button>
+    </div>
+  </div>
+  <div class="help-card help-card-error" role="alert" hidden>
+    <p class="help-card-title">{t(lang, 'help.error_title')}</p>
+    <p class="help-card-meta">{t(lang, 'help.error_text')}</p>
+    <button type="button" class="help-btn help-rec-retry">{t(lang, 'help.retry')}</button>
+  </div>
+  <div class="help-player" hidden>
+    <button type="button" class="help-btn help-btn-line help-rec-close" aria-label={t(lang, 'help.close')}>
+      <span>{t(lang, 'help.close')}</span>
+      <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+  import './player';
+</script>

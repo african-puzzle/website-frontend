@@ -1,0 +1,51 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "For di **Album** screen, you fit create and arrange your albums.",
+  "recordingTask": "group photos",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Group photos",
+      "steps": [
+        {
+          "text": "For **Album**, press one photo and hold am."
+        },
+        {
+          "text": "Tap another photo."
+        },
+        {
+          "text": "Tap **Group am**."
+        }
+      ],
+      "result": "Di photos dey inside one group wey im name na **Group**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Add content",
+      "body": "Tap di yellow button {yellow} to add photo, video, text or file."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "For di photos wey you choose, you fit also tap **Send am** or **Delete**."
+    },
+    {
+      "kind": "text",
+      "heading": "Choose di cover",
+      "body": "Press di cover for top and hold am, to change am or move am."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Allow one contact choose di photos wey e like"
+    }
+  ],
+  "questions": []
+}

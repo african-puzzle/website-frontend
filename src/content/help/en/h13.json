@@ -1,0 +1,58 @@
+{
+  "code": "H13",
+  "built": true,
+  "title": "Contacts",
+  "slug": "contacts",
+  "lead": "This is your contacts list.",
+  "recordingTask": "add a contact",
+  "linksHeading": "More in Contacts",
+  "tasks": [
+    {
+      "heading": "Add a contact",
+      "steps": [
+        {
+          "text": "In **Contacts**, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **New**."
+        },
+        {
+          "text": "Write the first name, the last name or the number. One is enough."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "The new contact is in the list."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "At step 2, tap **Import** to take a contact from your phone."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "In the list, tap the phone icon of a contact. Tap their number. Then tap **Call**, **SMS** or **WhatsApp**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Tap the photo of a contact to open their profile."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "See and change the details of a contact"
+    },
+    {
+      "page": "H15",
+      "line": "Save the measurements of a contact"
+    }
+  ],
+  "questions": []
+}

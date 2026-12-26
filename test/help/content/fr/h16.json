@@ -1,0 +1,25 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Créer votre compte et vous connecter",
+  "slug": "compte",
+  "lead": "Votre compte sert à vous connecter.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Une note vocale peut durer 1 minute."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "Si vous supprimez votre compte, tout son contenu est supprimé. Vous ne pourrez pas le récupérer."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": []
+}

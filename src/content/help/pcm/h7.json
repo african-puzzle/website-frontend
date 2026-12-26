@@ -1,0 +1,65 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Projects",
+  "slug": "projects",
+  "lead": "Dis na your project list.",
+  "recordingTask": "make one project",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make one project",
+      "steps": [
+        {
+          "text": "For **Projects**, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Text**."
+        },
+        {
+          "text": "Write your note, den tap **OK**."
+        },
+        {
+          "text": "Tap di back arrow, for top left."
+        }
+      ],
+      "result": "Your new project dey for di **Drafts** tab, wey get di pencil."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Di tabs",
+      "body": "**Active**, wey get di alarm clock: projects wey dia date never reach. **Drafts**, wey get di pencil: projects wey no get date. Di red tab: projects wey dia date don pass."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You fit also start project with photo, voice note or file."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add content to one project"
+    },
+    {
+      "page": "H9",
+      "line": "Record and listen to voice note"
+    },
+    {
+      "page": "H10",
+      "line": "Bring voice note from WhatsApp"
+    },
+    {
+      "page": "H11",
+      "line": "Choose di cover photo"
+    },
+    {
+      "page": "H12",
+      "line": "Mark finished project as money wey enter or money wey comot"
+    }
+  ],
+  "questions": []
+}
