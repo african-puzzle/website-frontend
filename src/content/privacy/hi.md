@@ -40,19 +40,19 @@ locale: hi
   <li>What you do in the app, when and how often: for example a project created, a search made, a payment added. Also the length of your visits, the errors shown and the type of connection (Wi-Fi or mobile network).</li>
   <li><strong>The amounts of money</strong> that you write in the app: price, amount paid and currency.</li>
   <li>Your profession, the language of the app, your city and your country.</li>
-  <li>A random installation number. It does not contain your name, your email address or your phone number. The app also adds a number for each visit and for each message.</li>
+  <li>A random installation number. It does not contain your name, your email address or your phone number. The app also adds a number for each visit and for each item sent.</li>
   <li>The make and model of your phone, its system, its screen size, its language, its time zone and the version of the app.</li>
-  <li>Your IP address is visible when the phone connects. We ask PostHog not to work out from it where you are.</li>
+  <li>PostHog sees your IP address when the phone connects, and can keep it with the statistics. We ask PostHog not to work out from it where you are.</li>
 </ul>
 <p>Not sent in these statistics: your name, the names and numbers of your contacts, your notes, your photos, your videos and your recordings.</p>
 <p><strong>When it is sent</strong></p>
 <p>Usually once a day, when you open the app with an Internet connection, and after each completed online backup. If a sending fails, the app tries again later.</p>
 <p><strong>Where it goes</strong></p>
-<p>To PostHog, a statistics company in the United States. The data is stored in Frankfurt, Germany. PostHog can have some data processed outside the European Union and publishes the list of its <a href="https://posthog.com/subprocessors">subprocessors</a>. Before the daily sending, the app also contacts a Google address to check the Internet connection. Google then sees your IP address, but no statistics.</p>
+<p>To PostHog, a statistics company in the United States. The data is stored in Frankfurt, Germany. PostHog can have some data processed outside the European Union and publishes the list of its <a href="https://posthog.com/subprocessors">subprocessors</a>. The app also contacts a Google address to check the Internet connection, before the daily sending and at some other moments. Google then sees your IP address, but no statistics. The button that stops the statistics does not stop this check.</p>
 <p><strong>How long it is kept</strong></p>
 <p>PostHog keeps the actions and the crash reports for 1 year. It then erases them, but not always immediately. The profession, language, city and country linked to the installation number stay until we erase them.</p>
 <p><strong>Crash reports</strong></p>
-<p>If the app has a serious error, it prepares a report: the type of error, the message, the technical trace and the version of the app. Before sending, it masks the email addresses, phone numbers and file paths that it recognises. It cannot recognise a name, so an error message can, rarely, hold one. The report goes to PostHog the next time the app starts, with the same installation number and the same information about the phone.</p>
+<p>If the app has an unexpected error, it prepares a report: the type of error, the message, the technical trace and the version of the app. Before sending, it masks the email addresses, phone numbers and file paths that it recognises. It cannot recognise a name, so an error message can, rarely, hold one. The report goes to PostHog the next time the app starts, with the same installation number and the same information about the phone.</p>
 <p><strong>How to refuse</strong></p>
 <p>The statistics and the reports are on from the start. To stop them, open Account → Security and data → "Usage statistics". The app then sends no more statistics and no more crash reports, and it erases those that wait on the phone. This button does not erase what PostHog already has.</p>
 
@@ -93,7 +93,7 @@ locale: hi
 <p><strong>Advertising partners:</strong> We do not use or share your information to advertise third-party products or services through the Services. We may use and share your personal information with third-party advertising partners to market our own Services.</p>
 
 <h2>4. International data transfers</h2>
-<p>The information of your account is stored in France. The usage statistics and crash reports of the app are stored in Germany (see section 1, B). We strive to protect your information in accordance with the requirements of laws applicable to the European Commission.</p>
+<p>The information of your account and your online backups are stored in France. The usage statistics and crash reports of the app are stored in Germany. PostHog, a company in the United States, can have some of them processed outside the European Union (see section 1, B). We strive to protect your information in accordance with the requirements of laws applicable to the European Commission.</p>
 
 <h2>5. Your choices</h2>
 <p>You have the right to object to or refuse certain uses of your personal information. When you have consented to the processing of your personal information, you may withdraw that consent at any time by contacting us as described below. For the app, the "Usage statistics" button stops the collection of the statistics and the crash reports (see section 1, B).</p>
@@ -108,7 +108,7 @@ locale: hi
 </ul>
 
 <h2>7. Data retention</h2>
-<p>We retain personal information we receive as described in this privacy policy for as long as you use our services or as long as necessary to fulfill the purposes for which it was collected. The information of your account is stored on servers managed in France by Clever Cloud. For the usage statistics and crash reports of the app, see section 1, B.</p>
+<p>We retain personal information we receive as described in this privacy policy for as long as you use our services or as long as necessary to fulfill the purposes for which it was collected. The information of your account and your online backups are stored on servers managed in France by Clever Cloud. For the usage statistics and crash reports of the app, see section 1, B.</p>
 
 <h2>8. Security of your data</h2>
 <p>We take steps to ensure that your information is processed securely and in accordance with this privacy policy. Unfortunately, no system is 100% secure and we cannot ensure or guarantee the security of information you provide to us.</p>
