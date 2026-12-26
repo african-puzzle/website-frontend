@@ -48,7 +48,7 @@ locale: fr
 <p><strong>Quand elles partent</strong></p>
 <p>En général une fois par jour, quand vous ouvrez l'application avec une connexion Internet, et après chaque sauvegarde en ligne terminée. Si un envoi échoue, l'application essaie de nouveau plus tard.</p>
 <p><strong>Où elles vont</strong></p>
-<p>Chez PostHog, une société de statistiques. Les données sont stockées à Francfort, en Allemagne. PostHog peut faire traiter certaines données hors de l'Union européenne et publie la liste de ses <a href="https://posthog.com/subprocessors">sous-traitants</a>. Avant l'envoi de chaque jour, l'application contacte aussi une adresse de Google pour vérifier la connexion Internet. Google voit alors votre adresse IP, mais aucune statistique.</p>
+<p>Chez PostHog, une société de statistiques américaine. Les données sont stockées à Francfort, en Allemagne. PostHog peut faire traiter certaines données hors de l'Union européenne et publie la liste de ses <a href="https://posthog.com/subprocessors">sous-traitants</a>. Avant l'envoi de chaque jour, l'application contacte aussi une adresse de Google pour vérifier la connexion Internet. Google voit alors votre adresse IP, mais aucune statistique.</p>
 <p><strong>Combien de temps elles sont gardées</strong></p>
 <p>PostHog garde les actions et les rapports de plantage pendant 1 an. Il les efface ensuite, mais pas toujours tout de suite. Le métier, la langue, la ville et le pays liés au numéro d'installation restent jusqu'à ce que nous les effacions.</p>
 <p><strong>Les rapports de plantage</strong></p>
@@ -93,7 +93,7 @@ locale: fr
 <p>Nous utilisons les sous-processeurs suivants :</p>
 <ul>
   <li>Google Analytics (USA)</li>
-  <li>PostHog (statistiques et rapports de plantage de l'application, Allemagne)</li>
+  <li>PostHog (USA) : statistiques d'utilisation et rapports de plantage de l'application, données stockées en Allemagne</li>
 </ul>
 <p><strong>Comment nous utilisons les technologies de collecte automatique :</strong> Nos utilisations des technologies entrent dans les catégories générales suivantes :</p>
 <ul>

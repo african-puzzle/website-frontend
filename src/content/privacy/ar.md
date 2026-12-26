@@ -48,7 +48,7 @@ locale: ar
 <p><strong>When it is sent</strong></p>
 <p>Usually once a day, when you open the app with an Internet connection, and after each completed online backup. If a sending fails, the app tries again later.</p>
 <p><strong>Where it goes</strong></p>
-<p>To PostHog, a statistics company. The data is stored in Frankfurt, Germany. PostHog can have some data processed outside the European Union and publishes the list of its <a href="https://posthog.com/subprocessors">subprocessors</a>. Before the daily sending, the app also contacts a Google address to check the Internet connection. Google then sees your IP address, but no statistics.</p>
+<p>To PostHog, a statistics company in the United States. The data is stored in Frankfurt, Germany. PostHog can have some data processed outside the European Union and publishes the list of its <a href="https://posthog.com/subprocessors">subprocessors</a>. Before the daily sending, the app also contacts a Google address to check the Internet connection. Google then sees your IP address, but no statistics.</p>
 <p><strong>How long it is kept</strong></p>
 <p>PostHog keeps the actions and the crash reports for 1 year. It then erases them, but not always immediately. The profession, language, city and country linked to the installation number stay until we erase them.</p>
 <p><strong>Crash reports</strong></p>
@@ -84,7 +84,7 @@ locale: ar
   <li>Enforcing our Terms of Use,</li>
   <li>Enforcing our legal obligations.</li>
 </ul>
-<p>For the usage statistics and crash reports of the app, we use this subprocessor: PostHog (Germany).</p>
+<p>For the usage statistics and crash reports of the app, we use this subprocessor: PostHog (USA). The data is stored in Germany.</p>
 
 <h2>3. Disclosure of your information to third parties</h2>
 <p>We may share your personal information with the following categories of third parties:</p>
