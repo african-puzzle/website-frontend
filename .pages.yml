@@ -917,7 +917,7 @@ content:
               - { name: heading, label: Heading of the task, type: string }
               - name: steps
                 label: Steps
-                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button. A tab name in bold gets the icon of the tab; write {no icon} after it for no icon."
                 type: object
                 list: true
                 fields:
@@ -982,7 +982,7 @@ content:
               - { name: heading, label: Heading of the task, type: string }
               - name: steps
                 label: Steps
-                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button. A tab name in bold gets the icon of the tab; write {no icon} after it for no icon."
                 type: object
                 list: true
                 fields:
@@ -1047,7 +1047,7 @@ content:
               - { name: heading, label: Heading of the task, type: string }
               - name: steps
                 label: Steps
-                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button. A tab name in bold gets the icon of the tab; write {no icon} after it for no icon."
                 type: object
                 list: true
                 fields:

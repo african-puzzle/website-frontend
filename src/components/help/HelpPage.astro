@@ -7,7 +7,7 @@ import RecordingCard from './RecordingCard.astro';
 import Questions from './Questions.astro';
 import Tasks from './Tasks.astro';
 import { t } from '../../i18n/utils';
-import { TABS, helpSite, recordingFor, rich, template, type HelpLang } from '../../lib/help';
+import { TABS, helpSite, recordingFor, rich, tabIcon, template, type HelpLang } from '../../lib/help';
 import { TAB_ICONS } from '../../lib/help-icons';
 
 interface Props {
@@ -32,8 +32,8 @@ const linksHeading =
   : type === 'tab' ? t(lang, 'help.more_in').replace('{tab}', () => page.title)
   : t(lang, 'help.next'));
 const contactOnly = type === 'start' || type === 'answers';
-// The page description is plain text: no bold marks, no picture of the yellow button.
-const plain = (s: string) => s.replace(/\*\*/g, '').replace(/ ?\{yellow\}/g, '').trim();
+// The page description is plain text: no marks, no picture of the yellow button, no icon.
+const plain = (s: string) => s.replace(/\*\*/g, '').replace(/ ?\{(yellow|no icon)\}/g, '').trim();
 ---
 
 <HelpLayout title={page.title} description={plain(page.lead) || page.title} lang={lang}>
@@ -91,7 +91,7 @@ const plain = (s: string) => s.replace(/\*\*/g, '').replace(/ ?\{yellow\}/g, '')
       {links.length > 0 && (
         <>
           <h2>{linksHeading}</h2>
-          {links.map((l) => <LinkRow href={site.url(l.page)} title={titleOf(l.page)} line={l.line} />)}
+          {links.map((l) => <LinkRow href={site.url(l.page)} code={l.page} title={titleOf(l.page)} line={l.line} />)}
         </>
       )}
 
@@ -102,7 +102,9 @@ const plain = (s: string) => s.replace(/\*\*/g, '').replace(/ ?\{yellow\}/g, '')
           </div>
           <h2>{t(lang, 'help.other_tabs')}</h2>
           <ul class="help-chips">
-            {TABS.filter((c) => c !== code).map((c) => <li><a href={site.url(c)}>{titleOf(c)}</a></li>)}
+            {TABS.filter((c) => c !== code).map((c) => (
+              <li><a href={site.url(c)}><Fragment set:html={tabIcon(c)} />{titleOf(c)}</a></li>
+            ))}
           </ul>
         </>
       )}

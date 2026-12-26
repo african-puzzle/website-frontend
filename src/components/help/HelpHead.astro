@@ -1,6 +1,6 @@
 ---
 import { t, localeNames } from '../../i18n/utils';
-import { HELP_LANGS, parentOf, type HelpSite } from '../../lib/help';
+import { HELP_LANGS, parentOf, tabIcon, type HelpSite } from '../../lib/help';
 
 interface Props {
   site: HelpSite;
@@ -21,6 +21,7 @@ const back = parent === 'H1' ? t(lang, 'help.all_help') : (site.pages.get(parent
       ) : (
         <a class="help-back help-back-arrow" href={site.url(parent)}>
           <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          <Fragment set:html={tabIcon(parent)} />
           {back}
         </a>
       )}

@@ -1,6 +1,6 @@
 ---
 // The questions of a page, each one closed. A link shows only when its page is built.
-import { rich, type HelpPageData, type HelpSite } from '../../lib/help';
+import { rich, tabIcon, type HelpPageData, type HelpSite } from '../../lib/help';
 
 interface Props {
   questions: HelpPageData['questions'];
@@ -20,7 +20,7 @@ const { questions, site, class: extra } = Astro.props;
           <svg class="help-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
         </summary>
         <p set:html={rich(q.answer)} />
-        {q.page && site.pages.get(q.page)?.built && <a href={site.url(q.page)}>{site.pages.get(q.page)!.title}</a>}
+        {q.page && site.pages.get(q.page)?.built && <a href={site.url(q.page)}><Fragment set:html={tabIcon(q.page)} />{site.pages.get(q.page)!.title}</a>}
       </details>
     ))}
   </div>

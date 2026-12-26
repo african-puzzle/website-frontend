@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { TAB_ICONS } from './help-icons';
 
 export const HELP_LANGS = ['fr', 'en', 'pcm'] as const;
 export type HelpLang = (typeof HELP_LANGS)[number];
@@ -17,9 +18,13 @@ export interface Recording {
   poster: string;
 }
 
-/** The start page of each language. The installed app opens these addresses: do not change them. */
+/**
+ * The start page of each language. The installed app opens these addresses: do not change them.
+ * It also opens the 4 tab pages (H3, H5, H7, H13) in the 3 languages: do not change the `slug` in their page files.
+ */
 export const HELP_BASE: Record<HelpLang, string> = { fr: 'comment-ca-marche', en: 'how-it-works', pcm: 'how-it-works' };
 
+// The installed app opens these pages by their address: see the comment above HELP_BASE.
 /** The 4 tab pages, in the order of the app. */
 export const TABS = ['H3', 'H5', 'H7', 'H13'];
 const PARENT: Record<string, string> = {
@@ -145,9 +150,26 @@ const escape = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)}
 const PLUS =
   '<span class="help-fab" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></span>';
 
+/** The icon of a tab (Album, Appointments, Projects, Contacts), to put before its name. Empty for another page. */
+export const tabIcon = (code: string) =>
+  Object.hasOwn(TAB_ICONS, code) ? `<span class="help-tab-icon" aria-hidden="true">${TAB_ICONS[code]}</span>` : '';
+
+/** The names of the 4 tabs, as the texts write them in the 3 languages. */
+const TAB_NAMES = new Map([
+  ['Album', 'H3'], ['Appointments', 'H5'], ['Rendez-vous', 'H5'], ['RDV', 'H5'],
+  ['Projects', 'H7'], ['Programmes', 'H7'], ['Contacts', 'H13'],
+]);
+
+/** A bold name. The name of a tab has its icon, on the same line; "{no icon}" after it leaves the icon out. */
+const label = (_: string, name: string, noIcon: string | undefined, mark: string) => {
+  const icon = noIcon ? '' : tabIcon(TAB_NAMES.get(name) ?? '');
+  const bold = `<strong class="help-lbl">${icon}${name}</strong>${mark}`;
+  return icon ? `<span class="help-tab-name">${bold}</span>` : bold;
+};
+
 /** Text of a page file: **label** is a control name, {yellow} is the picture of the yellow button. */
 export function rich(s: string): string {
   return escape(s)
-    .replace(/\*\*(.+?)\*\*/g, '<strong class="help-lbl">$1</strong>')
+    .replace(/\*\*(.+?)\*\*( ?\{no icon\})?([.,;:!?]?)/g, label)
     .replace(/ ?\{yellow\}([.,;:!?]?)/g, '&nbsp;<span class="help-keep">' + PLUS + '$1</span>');
 }

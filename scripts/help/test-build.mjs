@@ -63,8 +63,14 @@ for (const [lang, base] of [['fr', 'comment-ca-marche'], ['en', 'how-it-works'],
 for (const file of readdirSync(`${out}/dist`, { recursive: true }).filter((f) => /^(fr\/comment-ca-marche|en\/how-it-works|pcm\/how-it-works)\/.*index\.html$/.test(f))) {
   const html = readFileSync(`${out}/dist/${file}`, 'utf8');
   for (const [, d] of html.matchAll(/<meta[^>]+(?:name|property)="(?:og:|twitter:)?description"[^>]+content="([^"]*)"/g)) {
-    if (d.includes('**') || d.includes('{yellow}')) throw new Error(`test build: ${file} has a description with marks: ${d}`);
+    if (d.includes('**') || d.includes('{yellow}') || d.includes('{no icon}')) throw new Error(`test build: ${file} has a description with marks: ${d}`);
   }
+}
+// The name of a tab in bold has its icon; with "{no icon}" it has none.
+const account = readFileSync(`${out}/dist/en/how-it-works/account/index.html`, 'utf8');
+const lead = /<p class="help-lead">([\s\S]*?)<\/p>/.exec(account)?.[1] ?? '';
+if (lead.split('help-tab-icon').length !== 2 || lead.split('Contacts</strong>').length !== 3 || lead.includes('{no icon}')) {
+  throw new Error('test build: the account lead must show 2 bold "Contacts", the first with the icon, the second without.');
 }
 // A page with no recording in its own language shows no player: H13 has French and English recordings only.
 const pcmContacts = readFileSync(`${out}/dist/pcm/how-it-works/contacts/index.html`, 'utf8');
