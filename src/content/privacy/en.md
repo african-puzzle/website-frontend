@@ -84,9 +84,7 @@ locale: en
   <li>Enforcing our Terms of Use,</li>
   <li>Enforcing our legal obligations.</li>
 </ul>
-<ul>
-  <li>PostHog (statistics and crash reports of the app, Germany)</li>
-</ul>
+<p>For the usage statistics and crash reports of the app, we use this subprocessor: PostHog (Germany).</p>
 
 <h2>3. Disclosure of your information to third parties</h2>
 <p>We may share your personal information with the following categories of third parties:</p>
@@ -99,7 +97,7 @@ locale: en
 <p>The information of your account is stored in France. The usage statistics and crash reports of the app are stored in Germany (see section 1, B). We strive to protect your information in accordance with the requirements of laws applicable to the European Commission.</p>
 
 <h2>5. Your choices</h2>
-<p>You have the right to object to or refuse certain uses of your personal information. When you have consented to the processing of your personal information, you may withdraw that consent at any time by contacting us as described below. For the app, the "Usage statistics" button stops the collection of the statistics (see section 1, B).</p>
+<p>You have the right to object to or refuse certain uses of your personal information. When you have consented to the processing of your personal information, you may withdraw that consent at any time by contacting us as described below. For the app, the "Usage statistics" button stops the collection of the statistics and the crash reports (see section 1, B).</p>
 
 <h2>6. Your right to privacy</h2>
 <p>Depending on your location and in accordance with applicable laws, you may have the right to:</p>
@@ -111,7 +109,7 @@ locale: en
 </ul>
 
 <h2>7. Data retention</h2>
-<p>We retain personal information we receive as described in this privacy policy for as long as you use our services or as long as necessary to fulfill the purposes for which it was collected. Data is stored on servers managed in France by Clever Cloud.</p>
+<p>We retain personal information we receive as described in this privacy policy for as long as you use our services or as long as necessary to fulfill the purposes for which it was collected. The information of your account is stored on servers managed in France by Clever Cloud. For the usage statistics and crash reports of the app, see section 1, B.</p>
 
 <h2>8. Security of your data</h2>
 <p>We take steps to ensure that your information is processed securely and in accordance with this privacy policy. Unfortunately, no system is 100% secure and we cannot ensure or guarantee the security of information you provide to us.</p>
