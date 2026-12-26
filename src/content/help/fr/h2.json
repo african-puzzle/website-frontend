@@ -1,0 +1,59 @@
+{
+  "code": "H2",
+  "built": true,
+  "title": "Bien démarrer",
+  "slug": "demarrer",
+  "lead": "Décrivez ce que vous souhaitez retenir avec des photos et des notes vocales.",
+  "recordingTask": "créer votre premier Programme",
+  "linksHeading": "Ensuite",
+  "tasks": [
+    {
+      "heading": "Créer un Programme avec une photo et une note vocale",
+      "steps": [
+        {
+          "text": "Dans **Programmes**, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Galerie**. Choisissez une photo, puis confirmez."
+        },
+        {
+          "text": "Touchez encore le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Vocale**."
+        },
+        {
+          "text": "Touchez le micro et parlez."
+        },
+        {
+          "text": "Touchez **Stop**, puis **OK**."
+        }
+      ],
+      "result": "Votre premier Programme a une photo et une note vocale."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "L'aide dans l'application",
+      "body": "En haut de l'écran, touchez l'icône de la personne qui parle. L'aide de cet écran s'ouvre."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Après l'inscription, l'application peut montrer une vidéo de présentation."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Ajoutez un rendez-vous et liez-le à votre Programme"
+    },
+    {
+      "page": "H3",
+      "line": "Présentez votre travail à vos contacts"
+    }
+  ],
+  "questions": []
+}

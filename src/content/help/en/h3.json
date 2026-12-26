@@ -1,0 +1,51 @@
+{
+  "code": "H3",
+  "built": true,
+  "title": "Album",
+  "slug": "album",
+  "lead": "On the **Album** screen, you create and organize your albums.",
+  "recordingTask": "group photos",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Group photos",
+      "steps": [
+        {
+          "text": "In **Album**, press and hold a photo."
+        },
+        {
+          "text": "Tap one more photo."
+        },
+        {
+          "text": "Tap **Group**."
+        }
+      ],
+      "result": "The photos are in a group with the name **Group**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Add content",
+      "body": "Tap the yellow button {yellow} to add a photo, a video, a text or a file."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You can also **Share** or **Delete** the photos that you chose."
+    },
+    {
+      "kind": "text",
+      "heading": "Choose the cover",
+      "body": "Press and hold the cover at the top to change it or move it."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H4",
+      "line": "Let a contact choose the photos they like"
+    }
+  ],
+  "questions": []
+}

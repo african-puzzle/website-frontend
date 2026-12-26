@@ -234,6 +234,38 @@ components:
     fields:
       - { name: alt, label: "Photo description for screen readers", type: string }
 
+  help:
+    label: "Help pages: short words (buttons, headings, messages)"
+    type: object
+    fields:
+      - { name: site_name, label: "Name of the site, in the head", type: string, required: true }
+      - { name: all_help, label: "Link back to the start page", type: string, required: true }
+      - { name: language, label: "Name of the language list, for screen readers", type: string, required: true }
+      - { name: watch, label: "Button that starts the recording", type: string, required: true }
+      - { name: watch_task, label: "Title of the recording card", type: string, required: true, description: "Keep {task}: the site fills it in." }
+      - { name: length, label: "Recording card: length", type: string, required: true, description: "Keep {seconds}: the site fills it in." }
+      - { name: size, label: "Recording card: file size", type: string, required: true, description: "Keep {mb}: the site fills it in." }
+      - { name: loading, label: "Recording card: progress of the load", type: string, required: true, description: "Keep {done} and {total}: the site fills it in." }
+      - { name: stop, label: "Button that stops the load", type: string, required: true }
+      - { name: close, label: "Button that closes the recording", type: string, required: true }
+      - { name: error_title, label: "Heading when the recording does not load", type: string, required: true }
+      - { name: error_text, label: "Text when the recording does not load", type: string, required: true }
+      - { name: retry, label: "Button that loads the recording again", type: string, required: true }
+      - { name: good_to_know, label: "Heading of a note box", type: string, required: true }
+      - { name: careful, label: "Heading of a warning box", type: string, required: true }
+      - { name: more_in, label: "Heading of the links on a tab page", type: string, required: true, description: "Keep {tab}: the site fills it in." }
+      - { name: next, label: "Heading of the links on a task page", type: string, required: true }
+      - { name: new_title, label: "Start page and tab pages: link for new users, title", type: string, required: true }
+      - { name: new_line, label: "Start page and tab pages: link for new users, line under the title", type: string, required: true }
+      - { name: other_tabs, label: "Heading of the links to the other tabs", type: string, required: true }
+      - { name: choose_tab, label: "Start page: heading above the 4 tabs", type: string, required: true }
+      - { name: more_help, label: "Start page: heading of the more links", type: string, required: true }
+      - { name: stuck_title, label: "Last block: heading", type: string, required: true }
+      - { name: stuck_text, label: "Last block: text", type: string, required: true }
+      - { name: stuck_short, label: "Last block: short text", type: string, required: true }
+      - { name: problems, label: "Button to the problems page", type: string, required: true }
+      - { name: contact, label: "Button to the contact page", type: string, required: true }
+
 content:
   - name: homepage
     label: Homepage
@@ -836,3 +868,226 @@ content:
               - { name: order, label: Display order, type: number, required: true }
               - { name: showInFooter, label: Show in footer, type: boolean, default: false }
               - { name: showInContact, label: Show on contact page, type: boolean, default: false }
+
+  # Help pages ("how it works"). The recordings are not offered here: they come in through the repository.
+  # code, slug and built of a page are not fields on purpose: a save keeps them (merge: true).
+  - name: help-pages
+    label: Help pages (how it works)
+    type: group
+    items:
+      - name: help-words-fr
+        label: Help pages, short words (French)
+        type: file
+        path: src/i18n/translations/fr.json
+        format: json
+        fields:
+          - { name: help, component: help }
+      - name: help-words-en
+        label: Help pages, short words (English)
+        type: file
+        path: src/i18n/translations/en.json
+        format: json
+        fields:
+          - { name: help, component: help }
+      - name: help-words-pcm
+        label: Help pages, short words (Pidgin)
+        type: file
+        path: src/i18n/translations/pcm.json
+        format: json
+        fields:
+          - { name: help, component: help }
+      - name: help-fr
+        label: Help pages (French)
+        type: collection
+        path: src/content/help/fr
+        format: json
+        view:
+          fields: [title]
+          primary: title
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: lead, label: "First sentence below the title", type: text }
+          - { name: recordingTask, label: "Task of the recording (after the word Watch)", type: string }
+          - { name: linksHeading, label: "Heading above the links (empty: the usual heading)", type: string }
+          - name: tasks
+            label: Task with its steps
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Heading of the task, type: string }
+              - name: steps
+                label: Steps
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                type: object
+                list: true
+                fields:
+                  - { name: text, label: Step, type: text, required: true }
+              - { name: result, label: Result (last row), type: text }
+          - name: blocks
+            label: Notes and more text
+            type: object
+            list: true
+            fields:
+              - name: kind
+                label: Kind
+                type: select
+                required: true
+                options:
+                  values:
+                    - { value: note, label: "Note: Good to know" }
+                    - { value: care, label: "Note: Be careful" }
+                    - { value: text, label: Text }
+              - { name: heading, label: "Heading (empty: the usual heading of the note)", type: string }
+              - { name: body, label: Text, type: text }
+          - name: tiles
+            label: Large tab tiles (start page)
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H13", type: string, required: true }
+              - { name: line, label: Line below the name, type: string }
+          - name: links
+            label: Links to other pages
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H14", type: string, required: true }
+              - { name: line, label: Line below the title of that page, type: string }
+          - name: questions
+            label: Questions and answers
+            type: object
+            list: true
+            fields:
+              - { name: question, label: Question, type: string, required: true }
+              - { name: answer, label: Short answer, type: text, required: true }
+              - { name: page, label: "Page code of the link (can stay empty)", type: string }
+      - name: help-en
+        label: Help pages (English)
+        type: collection
+        path: src/content/help/en
+        format: json
+        view:
+          fields: [title]
+          primary: title
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: lead, label: "First sentence below the title", type: text }
+          - { name: recordingTask, label: "Task of the recording (after the word Watch)", type: string }
+          - { name: linksHeading, label: "Heading above the links (empty: the usual heading)", type: string }
+          - name: tasks
+            label: Task with its steps
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Heading of the task, type: string }
+              - name: steps
+                label: Steps
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                type: object
+                list: true
+                fields:
+                  - { name: text, label: Step, type: text, required: true }
+              - { name: result, label: Result (last row), type: text }
+          - name: blocks
+            label: Notes and more text
+            type: object
+            list: true
+            fields:
+              - name: kind
+                label: Kind
+                type: select
+                required: true
+                options:
+                  values:
+                    - { value: note, label: "Note: Good to know" }
+                    - { value: care, label: "Note: Be careful" }
+                    - { value: text, label: Text }
+              - { name: heading, label: "Heading (empty: the usual heading of the note)", type: string }
+              - { name: body, label: Text, type: text }
+          - name: tiles
+            label: Large tab tiles (start page)
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H13", type: string, required: true }
+              - { name: line, label: Line below the name, type: string }
+          - name: links
+            label: Links to other pages
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H14", type: string, required: true }
+              - { name: line, label: Line below the title of that page, type: string }
+          - name: questions
+            label: Questions and answers
+            type: object
+            list: true
+            fields:
+              - { name: question, label: Question, type: string, required: true }
+              - { name: answer, label: Short answer, type: text, required: true }
+              - { name: page, label: "Page code of the link (can stay empty)", type: string }
+      - name: help-pcm
+        label: Help pages (Pidgin)
+        type: collection
+        path: src/content/help/pcm
+        format: json
+        view:
+          fields: [title]
+          primary: title
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: lead, label: "First sentence below the title", type: text }
+          - { name: recordingTask, label: "Task of the recording (after the word Watch)", type: string }
+          - { name: linksHeading, label: "Heading above the links (empty: the usual heading)", type: string }
+          - name: tasks
+            label: Task with its steps
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Heading of the task, type: string }
+              - name: steps
+                label: Steps
+                description: "One action in each step. **word** shows the name of a button in bold. {yellow} shows the yellow button."
+                type: object
+                list: true
+                fields:
+                  - { name: text, label: Step, type: text, required: true }
+              - { name: result, label: Result (last row), type: text }
+          - name: blocks
+            label: Notes and more text
+            type: object
+            list: true
+            fields:
+              - name: kind
+                label: Kind
+                type: select
+                required: true
+                options:
+                  values:
+                    - { value: note, label: "Note: Good to know" }
+                    - { value: care, label: "Note: Be careful" }
+                    - { value: text, label: Text }
+              - { name: heading, label: "Heading (empty: the usual heading of the note)", type: string }
+              - { name: body, label: Text, type: text }
+          - name: tiles
+            label: Large tab tiles (start page)
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H13", type: string, required: true }
+              - { name: line, label: Line below the name, type: string }
+          - name: links
+            label: Links to other pages
+            type: object
+            list: true
+            fields:
+              - { name: page, label: "Page code, for example H14", type: string, required: true }
+              - { name: line, label: Line below the title of that page, type: string }
+          - name: questions
+            label: Questions and answers
+            type: object
+            list: true
+            fields:
+              - { name: question, label: Question, type: string, required: true }
+              - { name: answer, label: Short answer, type: text, required: true }
+              - { name: page, label: "Page code of the link (can stay empty)", type: string }

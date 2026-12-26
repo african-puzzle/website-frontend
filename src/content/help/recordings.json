@@ -1,0 +1,328 @@
+{
+  "recordings": [
+    {
+      "page": "H3",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 11,
+      "bytes": 215253,
+      "file": "/help/recordings/fr/H3.1356641435.mp4",
+      "poster": "/help/recordings/fr/H3.811ce9847d.webp"
+    },
+    {
+      "page": "H3",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 11,
+      "bytes": 200814,
+      "file": "/help/recordings/en/H3.e5907d1389.mp4",
+      "poster": "/help/recordings/en/H3.1ae23f0e3a.webp"
+    },
+    {
+      "page": "H3",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 11,
+      "bytes": 206658,
+      "file": "/help/recordings/pcm/H3.1cd732719f.mp4",
+      "poster": "/help/recordings/pcm/H3.4a1955be0d.webp"
+    },
+    {
+      "page": "H4",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 17,
+      "bytes": 683912,
+      "file": "/help/recordings/fr/H4.62c4af17e0.mp4",
+      "poster": "/help/recordings/fr/H4.5ad970c191.webp"
+    },
+    {
+      "page": "H4",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 18,
+      "bytes": 693670,
+      "file": "/help/recordings/en/H4.f0b9059dfa.mp4",
+      "poster": "/help/recordings/en/H4.9167a590f0.webp"
+    },
+    {
+      "page": "H4",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 18,
+      "bytes": 651337,
+      "file": "/help/recordings/pcm/H4.3e5c9833fa.mp4",
+      "poster": "/help/recordings/pcm/H4.d83874b2ec.webp"
+    },
+    {
+      "page": "H5",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 21,
+      "bytes": 247783,
+      "file": "/help/recordings/fr/H5.d3050073aa.mp4",
+      "poster": "/help/recordings/fr/H5.6ae7fcd9cf.webp"
+    },
+    {
+      "page": "H5",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 20,
+      "bytes": 242212,
+      "file": "/help/recordings/en/H5.3cae993083.mp4",
+      "poster": "/help/recordings/en/H5.5b5b8342de.webp"
+    },
+    {
+      "page": "H5",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 20,
+      "bytes": 249223,
+      "file": "/help/recordings/pcm/H5.b7155751a7.mp4",
+      "poster": "/help/recordings/pcm/H5.607e92b766.webp"
+    },
+    {
+      "page": "H6",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 12,
+      "bytes": 188264,
+      "file": "/help/recordings/fr/H6.9719a98e55.mp4",
+      "poster": "/help/recordings/fr/H6.7ff6629d37.webp"
+    },
+    {
+      "page": "H6",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 12,
+      "bytes": 169576,
+      "file": "/help/recordings/en/H6.e713bfb34a.mp4",
+      "poster": "/help/recordings/en/H6.301e0640cc.webp"
+    },
+    {
+      "page": "H6",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 12,
+      "bytes": 186681,
+      "file": "/help/recordings/pcm/H6.c1ce8b3a89.mp4",
+      "poster": "/help/recordings/pcm/H6.7f6337b5e3.webp"
+    },
+    {
+      "page": "H7",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 21,
+      "bytes": 205667,
+      "file": "/help/recordings/fr/H7.25210920e7.mp4",
+      "poster": "/help/recordings/fr/H7.2f8d3f21e1.webp"
+    },
+    {
+      "page": "H7",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 19,
+      "bytes": 187860,
+      "file": "/help/recordings/en/H7.5679c8186c.mp4",
+      "poster": "/help/recordings/en/H7.cee9044a3a.webp"
+    },
+    {
+      "page": "H7",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 20,
+      "bytes": 181076,
+      "file": "/help/recordings/pcm/H7.1d4902569e.mp4",
+      "poster": "/help/recordings/pcm/H7.aab24323d1.webp"
+    },
+    {
+      "page": "H9",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 14,
+      "bytes": 440313,
+      "file": "/help/recordings/fr/H9.bd533ba3f6.mp4",
+      "poster": "/help/recordings/fr/H9.5bcd9884c6.webp"
+    },
+    {
+      "page": "H9",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 14,
+      "bytes": 415957,
+      "file": "/help/recordings/en/H9.d2060f6390.mp4",
+      "poster": "/help/recordings/en/H9.6b6d5082ff.webp"
+    },
+    {
+      "page": "H9",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 13,
+      "bytes": 432530,
+      "file": "/help/recordings/pcm/H9.d7f2137749.mp4",
+      "poster": "/help/recordings/pcm/H9.391939bfca.webp"
+    },
+    {
+      "page": "H11",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 18,
+      "bytes": 595443,
+      "file": "/help/recordings/fr/H11.156693ef77.mp4",
+      "poster": "/help/recordings/fr/H11.714599f02f.webp"
+    },
+    {
+      "page": "H11",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 18,
+      "bytes": 587375,
+      "file": "/help/recordings/en/H11.1df3c9db8c.mp4",
+      "poster": "/help/recordings/en/H11.530347ba09.webp"
+    },
+    {
+      "page": "H11",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 17,
+      "bytes": 554849,
+      "file": "/help/recordings/pcm/H11.0c3cf95b6f.mp4",
+      "poster": "/help/recordings/pcm/H11.4fc6ee0f1f.webp"
+    },
+    {
+      "page": "H12",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 17,
+      "bytes": 353760,
+      "file": "/help/recordings/fr/H12.4cfcb3903e.mp4",
+      "poster": "/help/recordings/fr/H12.1b14445bb0.webp"
+    },
+    {
+      "page": "H12",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 17,
+      "bytes": 335078,
+      "file": "/help/recordings/en/H12.b70c2eb243.mp4",
+      "poster": "/help/recordings/en/H12.24d6688c44.webp"
+    },
+    {
+      "page": "H12",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 17,
+      "bytes": 353945,
+      "file": "/help/recordings/pcm/H12.ebdfe0bf20.mp4",
+      "poster": "/help/recordings/pcm/H12.3707220b52.webp"
+    },
+    {
+      "page": "H14",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 91564,
+      "file": "/help/recordings/fr/H14.7534dbbb2b.mp4",
+      "poster": "/help/recordings/fr/H14.4ec7be9797.webp"
+    },
+    {
+      "page": "H14",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 91045,
+      "file": "/help/recordings/en/H14.4d2c03dc29.mp4",
+      "poster": "/help/recordings/en/H14.f1898972e3.webp"
+    },
+    {
+      "page": "H14",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 75191,
+      "file": "/help/recordings/pcm/H14.2d74dfd71e.mp4",
+      "poster": "/help/recordings/pcm/H14.c2dfd6a0b4.webp"
+    },
+    {
+      "page": "H15",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 21,
+      "bytes": 234168,
+      "file": "/help/recordings/fr/H15.728a13f4a2.mp4",
+      "poster": "/help/recordings/fr/H15.fcc357bfd3.webp"
+    },
+    {
+      "page": "H15",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 21,
+      "bytes": 212726,
+      "file": "/help/recordings/en/H15.bc8a492526.mp4",
+      "poster": "/help/recordings/en/H15.e97d69db73.webp"
+    },
+    {
+      "page": "H15",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 21,
+      "bytes": 209852,
+      "file": "/help/recordings/pcm/H15.7864dab761.mp4",
+      "poster": "/help/recordings/pcm/H15.068a920ac7.webp"
+    },
+    {
+      "page": "H16",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 23,
+      "bytes": 727605,
+      "file": "/help/recordings/fr/H16.5e90ea27ff.mp4",
+      "poster": "/help/recordings/fr/H16.96956f884e.webp"
+    },
+    {
+      "page": "H16",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 24,
+      "bytes": 697191,
+      "file": "/help/recordings/en/H16.02b777e2e9.mp4",
+      "poster": "/help/recordings/en/H16.fd933d8dc8.webp"
+    },
+    {
+      "page": "H16",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 24,
+      "bytes": 677231,
+      "file": "/help/recordings/pcm/H16.5274b8ad22.mp4",
+      "poster": "/help/recordings/pcm/H16.126e8c8c3d.webp"
+    },
+    {
+      "page": "H18",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 181256,
+      "file": "/help/recordings/fr/H18.6fbf1a8bea.mp4",
+      "poster": "/help/recordings/fr/H18.f833a386a6.webp"
+    },
+    {
+      "page": "H18",
+      "lang": "en",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 166405,
+      "file": "/help/recordings/en/H18.4d5189faef.mp4",
+      "poster": "/help/recordings/en/H18.2b6b766a9a.webp"
+    },
+    {
+      "page": "H18",
+      "lang": "pcm",
+      "date": "2026-12-26",
+      "seconds": 10,
+      "bytes": 150052,
+      "file": "/help/recordings/pcm/H18.98680ff172.mp4",
+      "poster": "/help/recordings/pcm/H18.59136e1da8.webp"
+    }
+  ]
+}

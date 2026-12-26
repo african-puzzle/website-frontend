@@ -1,0 +1,70 @@
+{
+  "code": "H8",
+  "built": true,
+  "title": "Add photos, notes and files",
+  "slug": "add-content",
+  "lead": "One project dey keep your photos, notes and files for one place.",
+  "recordingTask": "add photos and one note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Add photos and one text note",
+      "steps": [
+        {
+          "text": "Inside di project, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Gallery**. Choose two photos, den confirm am."
+        },
+        {
+          "text": "Tap di yellow button {yellow} again."
+        },
+        {
+          "text": "Tap **Text**."
+        },
+        {
+          "text": "Write your note, den tap **OK**."
+        }
+      ],
+      "result": "Di project get one line of photos and one line of notes."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Di yellow button also get **Voice** and **File**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Tap one file to open am. Tap one photo or video to see am big."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Tap **Price** to write di price of your work."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "To change di name, tap di three dots for top. Den tap **Change Name**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Record voice note"
+    },
+    {
+      "page": "H11",
+      "line": "Choose di cover photo"
+    },
+    {
+      "page": "H15",
+      "line": "Save measurements"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,35 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Appointments",
+  "slug": "appointments",
+  "lead": "Each date with a contact is here, with its reminders.",
+  "recordingTask": "make an appointment",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make an appointment",
+      "steps": [
+        {
+          "text": "Tap the yellow button {yellow}."
+        },
+        {
+          "text": "Choose a contact."
+        },
+        {
+          "text": "Choose the day and the time, then tap **Save**."
+        }
+      ],
+      "result": "The appointment shows in the list of that day."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choose when the phone reminds you"
+    }
+  ],
+  "questions": []
+}

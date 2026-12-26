@@ -1,0 +1,77 @@
+{
+  "code": "H17",
+  "built": true,
+  "title": "Réglages et données",
+  "slug": "reglages",
+  "lead": "Ici, vous protégez l'application et vous choisissez ce que vous partagez.",
+  "recordingTask": "passer en thème sombre",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Passer en thème sombre",
+      "steps": [
+        {
+          "text": "Touchez les trois traits, en haut à gauche."
+        },
+        {
+          "text": "Touchez la lune."
+        }
+      ],
+      "result": "L'application passe en thème sombre."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Votre compte",
+      "body": "Dans le menu, touchez votre nom. Puis touchez **Mon identité** ou **Langue de l'application**."
+    },
+    {
+      "kind": "text",
+      "heading": "Sécurité et données",
+      "body": "Dans votre compte, touchez **Sécurité et données**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Face ID / Touch ID** : ouvrez l'application et les **Transactions** avec votre visage ou votre empreinte."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Statistiques d'utilisation** : envoyez ou non à African Puzzle les statistiques et les rapports d'erreur."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Localisation** : permet de remplir votre pays et votre ville dans Mon Identité. La ligne montre **Autorisée**, **Refusée** ou **Pas demandée**. **Pas demandée** : touchez la ligne, puis répondez à la question du téléphone. **Autorisée** : touchez la ligne, puis **Ouvrir les réglages**. **Refusée** : touchez la ligne, puis répondez à la question du téléphone ou touchez **Ouvrir les réglages**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Politique de Confidentialité** : ouvre le site d'African Puzzle."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Télécharger mes données** : un fichier ZIP avec vos données, photos et notes vocales."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "**Supprimer le compte** : supprime votre compte et son contenu."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H12",
+      "line": "Le code PIN des Transactions"
+    },
+    {
+      "page": "H18",
+      "line": "Réponses aux problèmes fréquents"
+    }
+  ],
+  "questions": []
+}

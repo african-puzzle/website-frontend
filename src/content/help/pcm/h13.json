@@ -1,0 +1,58 @@
+{
+  "code": "H13",
+  "built": true,
+  "title": "Contacts",
+  "slug": "contacts",
+  "lead": "Dis na your contact list.",
+  "recordingTask": "add one contact",
+  "linksHeading": "More for Contacts",
+  "tasks": [
+    {
+      "heading": "Add one contact",
+      "steps": [
+        {
+          "text": "For **Contacts**, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **New**."
+        },
+        {
+          "text": "Write di first name, di last name or di number. One don do."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "Di new contact dey for di list."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "For step 2, tap **Import** to bring contact from your phone."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "For di list, tap di phone icon of one contact. Tap im number. Den tap **Call**, **SMS** or **WhatsApp**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Tap di photo of one contact to open im profile."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "See and change di details of one contact"
+    },
+    {
+      "page": "H15",
+      "line": "Save di measurements of one contact"
+    }
+  ],
+  "questions": []
+}

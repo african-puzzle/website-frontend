@@ -1,0 +1,65 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Projects",
+  "slug": "projects",
+  "lead": "This is your list of projects.",
+  "recordingTask": "create a project",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Create a project",
+      "steps": [
+        {
+          "text": "In **Projects**, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Text**."
+        },
+        {
+          "text": "Write your note, then tap **OK**."
+        },
+        {
+          "text": "Tap the back arrow, at the top left."
+        }
+      ],
+      "result": "Your new project is in the **Drafts** tab, with the pencil."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "The tabs",
+      "body": "**Active**, with the alarm clock: projects with a date to come. **Drafts**, with the pencil: projects with no date. The red tab: projects with a date that has passed."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You can also start a project with a photo, a voice note or a file."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add content to a project"
+    },
+    {
+      "page": "H9",
+      "line": "Record and listen to a voice note"
+    },
+    {
+      "page": "H10",
+      "line": "Import a voice note from WhatsApp"
+    },
+    {
+      "page": "H11",
+      "line": "Choose the cover photo"
+    },
+    {
+      "page": "H12",
+      "line": "Mark a finished project as revenue or as an expense"
+    }
+  ],
+  "questions": []
+}

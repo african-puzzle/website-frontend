@@ -1,0 +1,54 @@
+{
+  "code": "H9",
+  "built": true,
+  "title": "Notes vocales",
+  "slug": "notes-vocales",
+  "lead": "Vous pouvez écouter les notes vocales tout en regardant les photos.",
+  "recordingTask": "enregistrer et écouter une note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Enregistrer et écouter une note vocale",
+      "steps": [
+        {
+          "text": "Dans le Programme, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Vocale**."
+        },
+        {
+          "text": "Touchez le micro et parlez."
+        },
+        {
+          "text": "Touchez **Stop**, puis **OK**."
+        },
+        {
+          "text": "Touchez la note pour l'écouter."
+        },
+        {
+          "text": "Pendant l'écoute, touchez une photo."
+        }
+      ],
+      "result": "La photo s'affiche en grand, et la note continue."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Une note vocale dure 1 minute au plus. Après 1 minute, l'enregistrement s'arrête seul."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H10",
+      "line": "Importer une note vocale de WhatsApp"
+    },
+    {
+      "page": "H8",
+      "line": "Ajouter des photos et des notes"
+    }
+  ],
+  "questions": []
+}

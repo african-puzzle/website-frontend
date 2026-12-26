@@ -1,0 +1,62 @@
+{
+  "code": "H6",
+  "built": true,
+  "title": "Reminders",
+  "slug": "reminders",
+  "lead": "The app reminds you of your appointments.",
+  "recordingTask": "choose the reminders",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Choose the reminders of an appointment",
+      "steps": [
+        {
+          "text": "In **Appointments**, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Choose the day, then turn on **Notification**."
+        },
+        {
+          "text": "Choose two reminders, for example **Due day** and **1 day before**."
+        },
+        {
+          "text": "Tap the clock, then the arrows, to choose the time."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "The window shows **2 Notifications**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "The choices are **Due day**, **1 day before**, **3 days before** and **1 week before**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "No time chosen? The reminder comes in the morning, afternoon or evening that you chose."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "Allow notifications for the app in the settings of your phone. If not, you get no reminders."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "To finish the appointment, tap **OK** again. Then choose the contact."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Create an appointment"
+    }
+  ],
+  "questions": []
+}

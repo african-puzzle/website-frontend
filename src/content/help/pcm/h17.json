@@ -1,0 +1,77 @@
+{
+  "code": "H17",
+  "built": true,
+  "title": "Settings and your data",
+  "slug": "settings",
+  "lead": "For here, you dey protect di app and you dey choose wetin you share.",
+  "recordingTask": "put di dark theme",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Put di dark theme",
+      "steps": [
+        {
+          "text": "Tap di three lines for top left."
+        },
+        {
+          "text": "Tap di moon."
+        }
+      ],
+      "result": "Di app don turn dark."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Your account",
+      "body": "For di menu, tap your name. Den tap **My identity** or **Langwej di app**."
+    },
+    {
+      "kind": "text",
+      "heading": "Security and data",
+      "body": "For your account, tap **Security and data**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Face ID / Touch ID**: open di app and **Transactions** with your face or fingerprint."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**How you dey use di app**: choose if di app go send statistics and crash reports to African Puzzle."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Location**: e dey help di app fill your country and city for My Identity. Di line dey show **You allow am**, **You no allow am** or **We never ask**. **We never ask**: tap di line, den answer di question wey di phone ask. **You allow am**: tap di line, den **Open Settings**. **You no allow am**: tap di line, den answer di question wey di phone ask or tap **Open Settings**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Privacy Policy**: e dey open di African Puzzle website."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Download my data**: one ZIP file with your data, photos and voice notes."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "**Delete account**: e go delete your account and everything wey dey inside."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H12",
+      "line": "Di PIN code of Transactions"
+    },
+    {
+      "page": "H18",
+      "line": "Answers to problems wey plenty people dey get"
+    }
+  ],
+  "questions": []
+}

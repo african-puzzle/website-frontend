@@ -1,0 +1,62 @@
+{
+  "code": "H6",
+  "built": true,
+  "title": "Rappels",
+  "slug": "rappels",
+  "lead": "L'application vous rappelle vos rendez-vous.",
+  "recordingTask": "choisir les rappels",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Choisir les rappels d'un rendez-vous",
+      "steps": [
+        {
+          "text": "Dans **RDV**, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Choisissez le jour, puis activez **Rappel**."
+        },
+        {
+          "text": "Choisissez deux rappels, par exemple **Le jour même** et **La veille**."
+        },
+        {
+          "text": "Touchez l'horloge, puis les flèches, pour choisir l'heure."
+        },
+        {
+          "text": "Touchez **OK**."
+        }
+      ],
+      "result": "La fenêtre affiche **2 Rappels actifs**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Les choix sont : **Le jour même**, **La veille**, **3 jours avant** et **1 semaine avant**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Sans heure, le rappel arrive le matin, l'après-midi ou le soir, selon votre choix."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "Autorisez les notifications de l'application dans les réglages du téléphone. Sinon, vous ne recevez pas les rappels."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Pour finir le rendez-vous, touchez encore **OK**. Puis choisissez le contact."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Créer un rendez-vous"
+    }
+  ],
+  "questions": []
+}

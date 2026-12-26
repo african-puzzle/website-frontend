@@ -1,0 +1,52 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Rendez-vous",
+  "slug": "rendez-vous",
+  "lead": "Voici vos rendez-vous.",
+  "recordingTask": "créer un rendez-vous",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer un rendez-vous",
+      "steps": [
+        {
+          "text": "Dans **RDV**, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Choisissez le jour, puis **Matin**, **Après-midi** ou **Soir**."
+        },
+        {
+          "text": "Touchez **OK**."
+        },
+        {
+          "text": "Touchez **Contacts**, puis choisissez le contact."
+        },
+        {
+          "text": "Choisissez le Programme."
+        }
+      ],
+      "result": "Le rendez-vous est dans la liste."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Le contact n'est pas encore dans vos contacts ? Touchez **Nouveau contact**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Pas encore de Programme ? Touchez le bouton jaune {yellow}, près de **Créer**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choisir quand l'application vous rappelle un rendez-vous"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,52 @@
+{
+  "code": "H11",
+  "built": true,
+  "title": "Cover photo of project",
+  "slug": "cover-photo",
+  "lead": "Di cover photo dey help you know your project sharp sharp.",
+  "recordingTask": "change di cover",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Change di cover and resize am",
+      "steps": [
+        {
+          "text": "Inside di project, press di cover for top and hold am."
+        },
+        {
+          "text": "Choose another photo of di project."
+        },
+        {
+          "text": "Press di cover again and hold am."
+        },
+        {
+          "text": "Tap **Resize**, den drag di photo."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "Di new cover go show, di way you want am."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "With two fingers, you fit also make di photo big."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "For di same window, you fit also tap **Photo** or **Gallery**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add photos to one project"
+    }
+  ],
+  "questions": []
+}

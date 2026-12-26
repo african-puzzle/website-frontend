@@ -1,0 +1,52 @@
+{
+  "code": "H5",
+  "built": true,
+  "title": "Appointments",
+  "slug": "appointments",
+  "lead": "These are your appointments.",
+  "recordingTask": "create an appointment",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Create an appointment",
+      "steps": [
+        {
+          "text": "In **Appointments**, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Choose the day, then **Morning**, **Afternoon** or **Evening**."
+        },
+        {
+          "text": "Tap **OK**."
+        },
+        {
+          "text": "Tap **Contacts**, then choose the contact."
+        },
+        {
+          "text": "Choose the project."
+        }
+      ],
+      "result": "The appointment is in the list."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Is the contact not in your contacts yet? Tap **New Contact**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "No project yet? Tap the yellow button {yellow}, next to **Create new**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H6",
+      "line": "Choose when the app reminds you of an appointment"
+    }
+  ],
+  "questions": []
+}

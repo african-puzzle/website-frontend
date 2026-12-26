@@ -1,0 +1,77 @@
+{
+  "code": "H17",
+  "built": true,
+  "title": "Settings and your data",
+  "slug": "settings",
+  "lead": "Here you protect the app and choose what you share.",
+  "recordingTask": "turn on the dark theme",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Turn on the dark theme",
+      "steps": [
+        {
+          "text": "Tap the three lines at the top left."
+        },
+        {
+          "text": "Tap the moon."
+        }
+      ],
+      "result": "The app is now dark."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Your account",
+      "body": "In the menu, tap your name. Then tap **My identity** or **App language**."
+    },
+    {
+      "kind": "text",
+      "heading": "Security and data",
+      "body": "In your account, tap **Security and data**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Face ID / Touch ID**: open the app and **Accounting** with your face or fingerprint."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Usage statistics**: choose if the app sends statistics and crash reports to African Puzzle."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Location**: lets the app fill in your country and city in My Identity. The row shows **Allowed**, **Denied** or **Not asked**. **Not asked**: tap the row, then answer the question of the phone. **Allowed**: tap the row, then **Open Settings**. **Denied**: tap the row, then answer the question of the phone or tap **Open Settings**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Privacy Policy**: opens the African Puzzle website."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "**Download my data**: a ZIP file with your data, photos and voice notes."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "**Delete account**: deletes your account and its content."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H12",
+      "line": "The PIN code of Accounting"
+    },
+    {
+      "page": "H18",
+      "line": "Answers to common problems"
+    }
+  ],
+  "questions": []
+}

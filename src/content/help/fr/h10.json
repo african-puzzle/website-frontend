@@ -1,0 +1,51 @@
+{
+  "code": "H10",
+  "built": true,
+  "title": "Importer depuis WhatsApp",
+  "slug": "importer",
+  "lead": "Importez dans un Programme les notes vocales de WhatsApp.",
+  "recordingTask": "importer une note vocale",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Importer une note vocale",
+      "steps": [
+        {
+          "text": "Dans WhatsApp, partagez la note vocale vers **African Puzzle WORKS**."
+        },
+        {
+          "text": "Choisissez le Programme."
+        },
+        {
+          "text": "Touchez **OK**."
+        }
+      ],
+      "result": "La note vocale est dans le Programme."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Vous n'avez pas encore de Programme ? Touchez **Créer un nouveau projet**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Une note de plus de 1 minute affiche le message « Cet audio dépasse 1 minute »."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Vous pouvez aussi partager des photos, des vidéos ou des fichiers vers l'application."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Enregistrer une note vocale"
+    }
+  ],
+  "questions": []
+}

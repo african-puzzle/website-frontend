@@ -1,0 +1,65 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Programmes",
+  "slug": "programmes",
+  "lead": "Voici votre liste de Programmes.",
+  "recordingTask": "créer un Programme",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Créer un Programme",
+      "steps": [
+        {
+          "text": "Dans **Programmes**, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Texte**."
+        },
+        {
+          "text": "Écrivez votre note, puis touchez **OK**."
+        },
+        {
+          "text": "Touchez la flèche de retour, en haut à gauche."
+        }
+      ],
+      "result": "Votre nouveau Programme est dans l'onglet **Brouillons**, avec le crayon."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Les onglets",
+      "body": "**Actifs**, avec le réveil : les Programmes avec une date à venir. **Brouillons**, avec le crayon : les Programmes sans date. L'onglet rouge : les Programmes dont la date est passée."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Vous pouvez aussi commencer un Programme avec une photo, une note vocale ou un fichier."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Ajouter du contenu à un Programme"
+    },
+    {
+      "page": "H9",
+      "line": "Enregistrer et écouter une note vocale"
+    },
+    {
+      "page": "H10",
+      "line": "Importer une note vocale de WhatsApp"
+    },
+    {
+      "page": "H11",
+      "line": "Choisir la photo de couverture"
+    },
+    {
+      "page": "H12",
+      "line": "Classer un Programme terminé en revenu ou en dépense"
+    }
+  ],
+  "questions": []
+}

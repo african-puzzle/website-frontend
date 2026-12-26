@@ -1,0 +1,57 @@
+{
+  "code": "H14",
+  "built": true,
+  "title": "Contact profile",
+  "slug": "contact-profile",
+  "lead": "This is the contact profile.",
+  "recordingTask": "open a profile",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Open the profile and the projects of a contact",
+      "steps": [
+        {
+          "text": "In **Contacts**, tap the photo of the contact."
+        },
+        {
+          "text": "Below their name, tap the projects icon."
+        }
+      ],
+      "result": "The profile shows only the projects of this contact."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "The other icons show their appointments, photos, notes and liked photos."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "The icons show when the contact has two or more kinds of content. With no icons, the list already shows everything. The **+** button shows the other icons."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "To change their details, tap the three dots at the top. Then tap **Edit**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "In the profile, tap their number to call them or send a message."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H15",
+      "line": "Save the measurements of a contact"
+    },
+    {
+      "page": "H4",
+      "line": "Present an album to this contact"
+    }
+  ],
+  "questions": []
+}

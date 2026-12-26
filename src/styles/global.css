@@ -146,6 +146,34 @@
   --theme-selection-bg: #d8b4fe;
   --theme-selection-text: #3d2664;
 
+  /* Help pages: colours and corners of the app. */
+  --theme-help-bg: #ffffff;
+  --theme-help-surface: #f7f7f7;
+  --theme-help-text: #3d3d3d;
+  --theme-help-muted: #6e6e6e;
+  --theme-help-brand: #3d2664;
+  --theme-help-line: #e2dfe8;
+  --theme-help-lilac: #e4d9ff;
+  --theme-help-head-from: #3d2664;
+  --theme-help-head-to: #1a1122;
+  --theme-help-on-head: #ffffff;
+  --theme-help-on-head-line: rgba(255, 255, 255, 0.55);
+  --theme-help-prim: #3d2664;
+  --theme-help-on-prim: #ffffff;
+  --theme-help-yellow: #ffaa00;
+  --theme-help-on-yellow: #3d2664;
+  --theme-help-shadow: rgba(0, 0, 0, 0.3);
+  --theme-help-care: #ffe6e6;
+  --theme-help-care-text: #950000;
+  --theme-help-player-bg: #000000;
+  /* Button, note and width of the help pages. */
+  --theme-help-btn-radius: 4px;
+  --theme-help-btn: var(--theme-help-prim);
+  --theme-help-btn-case: uppercase;
+  --theme-help-note: #fff5e6;
+  --theme-help-card-radius: 12px;
+  --theme-help-width: 960px;
+
   /* Texture overlay laid over image-backed sections; transparent in light mode */
   --theme-texture-overlay: rgba(0, 0, 0, 0);
 }
@@ -203,6 +231,19 @@
 
   --theme-selection-bg: #6b21a8;
   --theme-selection-text: #f3e8ff;
+
+  --theme-help-bg: #121017;
+  --theme-help-surface: #272233;
+  --theme-help-text: #f5f3f8;
+  --theme-help-muted: #938e9d;
+  --theme-help-brand: #d9d2e6;
+  --theme-help-line: #322b3f;
+  --theme-help-lilac: #272233;
+  --theme-help-prim: #5e4a7d;
+  --theme-help-care: #3a1f1f;
+  --theme-help-care-text: #ff9b9b;
+  --theme-help-btn: var(--theme-help-prim);
+  --theme-help-note: #3a2a10;
 
   /* Darkens light PNG/SVG textures so dark tokens read through */
   --theme-texture-overlay: rgba(10, 6, 24, 0.72);

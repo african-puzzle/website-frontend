@@ -1,0 +1,55 @@
+{
+  "code": "H15",
+  "built": true,
+  "title": "Measurements",
+  "slug": "measurements",
+  "lead": "These are the measurements saved for this contact.",
+  "recordingTask": "change a measurement",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Change a measurement",
+      "steps": [
+        {
+          "text": "In **Contacts**, tap the photo of the contact."
+        },
+        {
+          "text": "Tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Sizes**."
+        },
+        {
+          "text": "Tap a measurement."
+        },
+        {
+          "text": "Slide the ruler to the correct value."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "The new value is saved."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Measurements are only for some trades, for example tailor or shoemaker."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "A project can also have its own measurements."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Open the profile of a contact"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,51 @@
+{
+  "code": "H10",
+  "built": true,
+  "title": "Import from WhatsApp",
+  "slug": "import",
+  "lead": "Import voice notes from WhatsApp into a project.",
+  "recordingTask": "import a voice note",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Import a voice note",
+      "steps": [
+        {
+          "text": "In WhatsApp, share the voice note to **African Puzzle WORKS**."
+        },
+        {
+          "text": "Choose the project."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "The voice note is in the project."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "No project yet? Tap **Create a new project**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "A note longer than 1 minute shows “This audio is longer than 1 minute”."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "You can also share photos, videos or files to the app."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H9",
+      "line": "Record a voice note"
+    }
+  ],
+  "questions": []
+}

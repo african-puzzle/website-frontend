@@ -1,0 +1,63 @@
+{
+  "code": "H12",
+  "built": true,
+  "title": "Money wey enter and comot",
+  "slug": "income-expenses",
+  "lead": "Mark finished project as money wey enter or money wey comot.",
+  "recordingTask": "mark project as money wey enter",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Mark one finished project",
+      "steps": [
+        {
+          "text": "For **Projects**, tap di red tab."
+        },
+        {
+          "text": "Open di finished project."
+        },
+        {
+          "text": "Tap di three dots, den **Transactions**."
+        },
+        {
+          "text": "Tap **Money wey enter**, den **OK**."
+        }
+      ],
+      "result": "Di transaction don save for dis month."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "If di project cost you money, tap **Money wey comot**."
+    },
+    {
+      "kind": "note",
+      "heading": "Examples",
+      "body": "Money wey enter: customer pay you, or you sell something. Money wey comot: you buy something, repair, or pay supplier."
+    },
+    {
+      "kind": "text",
+      "heading": "See di money of each month",
+      "body": "For di menu wey get three lines, tap **Transactions**. Di screen dey show di money wey enter and comot, month by month."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Di app fit ask for PIN code before **Transactions**. E go ask for dis code if your phone get Face ID or fingerprint. Di first time, you go create dis code wey get 4 numbers. After dat, your face or fingerprint fit be enough. If you forget di code, tap **You forget PIN?**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add content to one project"
+    },
+    {
+      "page": "H7",
+      "line": "Active, Drafts and di red tab"
+    }
+  ],
+  "questions": []
+}

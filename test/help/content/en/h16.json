@@ -1,0 +1,25 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Create your account and log in",
+  "slug": "account",
+  "lead": "Your account is how you log in.",
+  "recordingTask": "",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "A voice note can be 1 minute long."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "If you delete your account, all its content is deleted. You cannot get it back."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": []
+}

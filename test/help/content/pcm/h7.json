@@ -1,0 +1,51 @@
+{
+  "code": "H7",
+  "built": true,
+  "title": "Projects",
+  "slug": "projects",
+  "lead": "Dis na your project list. Each project dey track work for one contact.",
+  "recordingTask": "make project",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Make project",
+      "steps": [
+        {
+          "text": "Tap di yellow button {yellow}."
+        },
+        {
+          "text": "Choose one contact, or continue without contact."
+        },
+        {
+          "text": "Add photo or voice note."
+        }
+      ],
+      "result": "Di new project dey for **Drafts**."
+    }
+  ],
+  "blocks": [],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Put things inside project"
+    },
+    {
+      "page": "H9",
+      "line": "Record and listen"
+    },
+    {
+      "page": "H10",
+      "line": "Bring voice note enter project"
+    },
+    {
+      "page": "H11",
+      "line": "Choose and crop di cover"
+    },
+    {
+      "page": "H12",
+      "line": "Save one finished project"
+    }
+  ],
+  "questions": []
+}

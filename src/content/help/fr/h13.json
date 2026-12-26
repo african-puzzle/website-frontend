@@ -1,0 +1,58 @@
+{
+  "code": "H13",
+  "built": true,
+  "title": "Contacts",
+  "slug": "contacts",
+  "lead": "Voici votre liste de contacts.",
+  "recordingTask": "ajouter un contact",
+  "linksHeading": "Aller plus loin avec les contacts",
+  "tasks": [
+    {
+      "heading": "Ajouter un contact",
+      "steps": [
+        {
+          "text": "Dans **Contacts**, touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Nouveau**."
+        },
+        {
+          "text": "Écrivez le prénom, le nom ou le numéro. Un seul suffit."
+        },
+        {
+          "text": "Touchez **OK**."
+        }
+      ],
+      "result": "Le nouveau contact est dans la liste."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "À l'étape 2, touchez **Importer** pour prendre un contact de votre téléphone."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Dans la liste, touchez l'icône du téléphone d'un contact. Touchez son numéro. Puis touchez **Appel**, **SMS** ou **WhatsApp**."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Touchez la photo d'un contact pour ouvrir son profil."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Voir et modifier ses informations"
+    },
+    {
+      "page": "H15",
+      "line": "Enregistrer les mesures d'un contact"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,62 @@
+{
+  "code": "H6",
+  "built": true,
+  "title": "Reminders",
+  "slug": "reminders",
+  "lead": "Di app dey remind you of your appointments.",
+  "recordingTask": "choose di reminders",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Choose di reminders of one appointment",
+      "steps": [
+        {
+          "text": "For **Rendez-vous**, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Choose di day, den put **Reminder** on."
+        },
+        {
+          "text": "Choose two reminders, for example **Di same day** and **1 day before am**."
+        },
+        {
+          "text": "Tap di clock, den di arrows, to choose di time."
+        },
+        {
+          "text": "Tap **OK**."
+        }
+      ],
+      "result": "Di window dey show **2 Reminders dey on**."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You fit choose **Di same day** or **1 day before am**. You fit also choose **3 days before am** or **1 week before am**."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You no choose time? Di reminder go come for di morning, afternoon or evening wey you choose."
+    },
+    {
+      "kind": "care",
+      "heading": "",
+      "body": "Allow notification for di app for di Settings of your phone. If not, reminder no go reach you."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "To finish di appointment, tap **OK** again. Den choose di contact."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Make one appointment"
+    }
+  ],
+  "questions": []
+}

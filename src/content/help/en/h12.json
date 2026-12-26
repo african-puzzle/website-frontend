@@ -1,0 +1,63 @@
+{
+  "code": "H12",
+  "built": true,
+  "title": "Revenue and expenses",
+  "slug": "income-expenses",
+  "lead": "Mark a finished project as revenue or as an expense.",
+  "recordingTask": "mark a project as revenue",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Mark a finished project",
+      "steps": [
+        {
+          "text": "In **Projects**, tap the red tab."
+        },
+        {
+          "text": "Open the finished project."
+        },
+        {
+          "text": "Tap the three dots, then **Accounting**."
+        },
+        {
+          "text": "Tap **Revenue**, then **OK**."
+        }
+      ],
+      "result": "The entry is saved in the current month."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "If the project cost you money, tap **Expenses**."
+    },
+    {
+      "kind": "note",
+      "heading": "Examples",
+      "body": "Revenue: a customer paid you, or you sold a product. Expenses: a purchase, a repair or a payment to a supplier."
+    },
+    {
+      "kind": "text",
+      "heading": "See the money of each month",
+      "body": "In the menu with three lines, tap **Accounting**. The screen shows the money that came in and went out, month by month."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "The app can ask for a PIN code before **Accounting**. It asks for this code if your phone uses Face ID or a fingerprint. The first time, you create this 4-digit code. After that, your face or fingerprint can be enough. If you forget the code, tap **Forgot PIN?**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Add content to a project"
+    },
+    {
+      "page": "H7",
+      "line": "Active, Drafts and the red tab"
+    }
+  ],
+  "questions": []
+}

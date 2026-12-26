@@ -1,0 +1,59 @@
+{
+  "code": "H2",
+  "built": true,
+  "title": "How to start",
+  "slug": "get-started",
+  "lead": "Use photo and voice note to explain wetin you want remember.",
+  "recordingTask": "make your first project",
+  "linksHeading": "Next",
+  "tasks": [
+    {
+      "heading": "Make one project with one photo and one voice note",
+      "steps": [
+        {
+          "text": "For **Projects**, tap di yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Gallery**. Choose one photo, den confirm am."
+        },
+        {
+          "text": "Tap di yellow button {yellow} again."
+        },
+        {
+          "text": "Tap **Voice**."
+        },
+        {
+          "text": "Tap di microphone and talk."
+        },
+        {
+          "text": "Tap **Stop**, den **OK**."
+        }
+      ],
+      "result": "Your first project get one photo and one voice note."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Help inside di app",
+      "body": "For top of di screen, tap di icon of one person wey dey talk. Di help for dat screen go open."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "After you sign up, di app fit show one introduction video."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Add appointment and link am to your project"
+    },
+    {
+      "page": "H3",
+      "line": "Show your work to your contacts"
+    }
+  ],
+  "questions": []
+}

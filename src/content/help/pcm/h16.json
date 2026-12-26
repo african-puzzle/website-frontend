@@ -1,0 +1,71 @@
+{
+  "code": "H16",
+  "built": true,
+  "title": "Create account and log in",
+  "slug": "account",
+  "lead": "Create your account, den write di code wey you get.",
+  "recordingTask": "create account",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Create your account",
+      "steps": [
+        {
+          "text": "Tap **Sign up**."
+        },
+        {
+          "text": "Choose **Email**, den write your email address."
+        },
+        {
+          "text": "Write your first name and your last name. Den tap **Continue**."
+        },
+        {
+          "text": "Choose wetin you do for work, your language and your gender. Tick di box to accept di terms."
+        },
+        {
+          "text": "Tap **Start**."
+        },
+        {
+          "text": "Write di code wey you get."
+        }
+      ],
+      "result": "Your account don create."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "You fit also choose **SMS** or **WhatsApp**. Den write your phone number."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Di first time wey you open di app, choose di app language. After di introduction, sign-up fit open by imself."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "During sign-up, di app fit ask for your location. E go choose your country and your country code. Tap **OK** to continue."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H2",
+      "line": "Make your first project"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Di code no reach me",
+      "answer": "Wait make di countdown finish. Den tap di option to send di code again, under di code.",
+      "page": ""
+    },
+    {
+      "question": "How I go log in again?",
+      "answer": "Tap **Log in**. Choose how you go log in. Write your email address or your number, den di code.",
+      "page": ""
+    }
+  ]
+}

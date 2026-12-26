@@ -1,0 +1,55 @@
+{
+  "code": "H15",
+  "built": true,
+  "title": "Mensurations",
+  "slug": "mensurations",
+  "lead": "Voici les mesures enregistrées pour ce contact.",
+  "recordingTask": "changer une mesure",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Changer une mesure",
+      "steps": [
+        {
+          "text": "Dans **Contacts**, touchez la photo du contact."
+        },
+        {
+          "text": "Touchez le bouton jaune {yellow}."
+        },
+        {
+          "text": "Touchez **Mesures**."
+        },
+        {
+          "text": "Touchez une mesure."
+        },
+        {
+          "text": "Faites glisser la règle jusqu'à la bonne valeur."
+        },
+        {
+          "text": "Touchez **OK**."
+        }
+      ],
+      "result": "La nouvelle valeur est enregistrée."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Les mesures existent pour certains métiers, par exemple tailleur ou cordonnier."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Un Programme peut aussi avoir ses propres mesures."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H14",
+      "line": "Ouvrir le profil d'un contact"
+    }
+  ],
+  "questions": []
+}

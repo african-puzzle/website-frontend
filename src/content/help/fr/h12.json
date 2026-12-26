@@ -1,0 +1,63 @@
+{
+  "code": "H12",
+  "built": true,
+  "title": "Revenus et dépenses",
+  "slug": "revenus-et-depenses",
+  "lead": "Classez un Programme terminé en revenu ou en dépense.",
+  "recordingTask": "classer un Programme en revenu",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Classer un Programme terminé",
+      "steps": [
+        {
+          "text": "Dans **Programmes**, touchez l'onglet rouge."
+        },
+        {
+          "text": "Ouvrez le Programme terminé."
+        },
+        {
+          "text": "Touchez les trois points, puis **Transactions**."
+        },
+        {
+          "text": "Touchez **Revenus**, puis **OK**."
+        }
+      ],
+      "result": "La transaction est enregistrée dans le mois en cours."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Si le Programme vous a coûté de l'argent, touchez **Dépenses**."
+    },
+    {
+      "kind": "note",
+      "heading": "Exemples",
+      "body": "Revenus : un client vous a payé, ou vous avez vendu un produit. Dépenses : un achat, une réparation ou le paiement d'un fournisseur."
+    },
+    {
+      "kind": "text",
+      "heading": "Voir l'argent de chaque mois",
+      "body": "Dans le menu aux trois traits, touchez **Transactions**. L'écran montre l'argent reçu et dépensé, mois par mois."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "L'application peut demander un code PIN avant les **Transactions**. Elle le demande si votre téléphone a Face ID ou une empreinte. La première fois, vous créez ce code de 4 chiffres. Ensuite, votre visage ou votre empreinte peut suffire. En cas d'oubli, touchez **PIN oublié ?**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Ajouter du contenu à un Programme"
+    },
+    {
+      "page": "H7",
+      "line": "Actifs, Brouillons et Passés"
+    }
+  ],
+  "questions": []
+}

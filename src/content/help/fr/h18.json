@@ -1,0 +1,61 @@
+{
+  "code": "H18",
+  "built": true,
+  "title": "Un problème ?",
+  "slug": "problemes",
+  "lead": "Trouvez votre problème dans la liste. Touchez-le pour voir la réponse.",
+  "recordingTask": "ouvrir l'aide d'une page",
+  "linksHeading": "",
+  "tasks": [],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "L'aide dans l'application",
+      "body": "En haut de l'écran, touchez l'icône de la personne qui parle. Lisez l'aide, ou écoutez-la."
+    }
+  ],
+  "tiles": [],
+  "links": [],
+  "questions": [
+    {
+      "question": "Le code n'est pas arrivé",
+      "answer": "Sur l'écran du code, attendez la fin du compte à rebours. Puis touchez l'option pour renvoyer le code.",
+      "page": "H16"
+    },
+    {
+      "question": "Je ne vois pas le bouton du menu",
+      "answer": "Le bouton du menu a trois traits. Il est en haut à gauche, sur les 4 onglets : Album, RDV, Programmes et Contacts.",
+      "page": ""
+    },
+    {
+      "question": "Mon Programme est dans l'onglet rouge",
+      "answer": "Sa date est passée. Vous pouvez le classer en revenu ou en dépense.",
+      "page": "H12"
+    },
+    {
+      "question": "Ma note vocale s'arrête seule",
+      "answer": "Une note vocale dure 1 minute au plus.",
+      "page": "H9"
+    },
+    {
+      "question": "L'application demande un code PIN",
+      "answer": "Elle le demande avant les **Transactions**. La première fois, vous créez ce code. En cas d'oubli, touchez **PIN oublié ?**.",
+      "page": "H12"
+    },
+    {
+      "question": "Je ne reçois pas les rappels",
+      "answer": "Autorisez les notifications de l'application dans les réglages du téléphone.",
+      "page": "H6"
+    },
+    {
+      "question": "Je veux une copie de mes données",
+      "answer": "Dans le menu, touchez votre nom. Votre compte contient le téléchargement de vos données.",
+      "page": "H17"
+    },
+    {
+      "question": "Je veux supprimer mon compte",
+      "answer": "Dans le menu, touchez votre nom. Votre compte contient **Supprimer le compte**.",
+      "page": "H17"
+    }
+  ]
+}

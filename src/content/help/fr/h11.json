@@ -1,0 +1,52 @@
+{
+  "code": "H11",
+  "built": true,
+  "title": "Photo de couverture d'un Programme",
+  "slug": "photo-de-couverture",
+  "lead": "La photo de couverture vous aide à retrouver vite votre Programme.",
+  "recordingTask": "changer la couverture",
+  "linksHeading": "",
+  "tasks": [
+    {
+      "heading": "Changer et recadrer la couverture",
+      "steps": [
+        {
+          "text": "Dans le Programme, touchez longuement la couverture, en haut."
+        },
+        {
+          "text": "Choisissez une autre photo du Programme."
+        },
+        {
+          "text": "Touchez encore longuement la couverture."
+        },
+        {
+          "text": "Touchez **Redimensionner**, puis faites glisser la photo."
+        },
+        {
+          "text": "Touchez **OK**."
+        }
+      ],
+      "result": "La nouvelle couverture s'affiche, cadrée comme vous le voulez."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "Avec deux doigts, vous pouvez aussi agrandir la photo."
+    },
+    {
+      "kind": "text",
+      "heading": "",
+      "body": "Dans la même fenêtre, vous pouvez aussi toucher **Photo** ou **Galerie**."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H8",
+      "line": "Ajouter des photos à un Programme"
+    }
+  ],
+  "questions": []
+}

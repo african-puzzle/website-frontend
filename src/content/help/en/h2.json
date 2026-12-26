@@ -1,0 +1,59 @@
+{
+  "code": "H2",
+  "built": true,
+  "title": "Get started",
+  "slug": "get-started",
+  "lead": "Describe what you want to remember using photos and voice notes.",
+  "recordingTask": "create your first project",
+  "linksHeading": "Next",
+  "tasks": [
+    {
+      "heading": "Create a project with a photo and a voice note",
+      "steps": [
+        {
+          "text": "In **Projects**, tap the yellow button {yellow}."
+        },
+        {
+          "text": "Tap **Gallery**. Choose a photo, then confirm."
+        },
+        {
+          "text": "Tap the yellow button {yellow} again."
+        },
+        {
+          "text": "Tap **Voice**."
+        },
+        {
+          "text": "Tap the microphone and speak."
+        },
+        {
+          "text": "Tap **Stop**, then **OK**."
+        }
+      ],
+      "result": "Your first project has a photo and a voice note."
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "heading": "Help inside the app",
+      "body": "At the top of the screen, tap the icon of a person who speaks. The help for that screen opens."
+    },
+    {
+      "kind": "note",
+      "heading": "",
+      "body": "After you sign up, the app can show an introduction video."
+    }
+  ],
+  "tiles": [],
+  "links": [
+    {
+      "page": "H5",
+      "line": "Add an appointment and link it to your project"
+    },
+    {
+      "page": "H3",
+      "line": "Present your work to your contacts"
+    }
+  ],
+  "questions": []
+}
