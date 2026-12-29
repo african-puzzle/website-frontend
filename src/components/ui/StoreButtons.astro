@@ -1,6 +1,7 @@
 ---
 import { t, type Locale } from '../../i18n/utils';
 import { appStoreUrl, playStoreUrl, storesReady } from '../../lib/stores';
+import GooglePlayBadge from './GooglePlayBadge.astro';
 
 interface Props {
   lang: Locale;
@@ -27,13 +28,7 @@ const badge = lang === 'fr' ? { lang: 'fr', width: 177 } : { lang: 'en', width: 
     )}
     {playStoreUrl && (
       <a href={playStoreUrl} target="_blank" rel="noopener noreferrer">
-        <img
-          src="/images/google-play-badge.svg"
-          alt={t(lang, 'download.play_badge_live_alt')}
-          width="189"
-          height="56"
-          class="h-14 w-auto"
-        />
+        <GooglePlayBadge lang={lang} />
       </a>
     )}
   </div>
