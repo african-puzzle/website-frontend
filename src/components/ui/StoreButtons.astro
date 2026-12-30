@@ -8,8 +8,8 @@ interface Props {
 }
 
 const { lang, class: className = '' } = Astro.props;
-// Apple's own files, unchanged: its rules do not allow a redrawn badge. French has one, the others use English
-const badge = lang === 'fr' ? { lang: 'fr', width: 177 } : { lang: 'en', width: 168 };
+// Apple's own files, unchanged: its rules do not allow a redrawn badge. French and Arabic have one, the others use English
+const badge = { file: lang === 'fr' || lang === 'ar' ? lang : 'en', width: lang === 'fr' ? 177 : 168 };
 ---
 
 {storesReady ? (
@@ -17,7 +17,7 @@ const badge = lang === 'fr' ? { lang: 'fr', width: 177 } : { lang: 'en', width: 
     {appStoreUrl && (
       <a href={appStoreUrl} target="_blank" rel="noopener noreferrer">
         <img
-          src={`/images/app-store-badge-${badge.lang}.svg`}
+          src={`/images/app-store-badge-${badge.file}.svg`}
           alt={`${t(lang, 'invite.app_badge_live_eyebrow')} ${t(lang, 'download.app_badge_title')}`}
           width={badge.width}
           height="56"
