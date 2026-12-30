@@ -1,0 +1,21 @@
+---
+import { t, type Locale } from '../../i18n/utils';
+
+interface Props {
+  lang: Locale;
+  class?: string;
+}
+
+const { lang, class: className = 'h-14' } = Astro.props;
+// Google's own files, unchanged, from its Partner Marketing Hub. It has no Pidgin badge: Pidgin uses English.
+// max-w-none: a narrow row must not squeeze the badge
+const file = lang === 'pcm' ? 'en' : lang;
+---
+
+<img
+  src={`/images/google-play-badge-${file}.svg`}
+  alt={t(lang, 'download.play_badge_live_alt')}
+  width="189"
+  height="56"
+  class:list={['w-auto max-w-none', className]}
+/>

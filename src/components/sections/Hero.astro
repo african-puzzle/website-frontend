@@ -3,6 +3,7 @@ import { t, type Locale } from '../../i18n/utils';
 import site from '../../content/settings/site.json';
 import PhoneFrame from '../ui/PhoneFrame.astro';
 import AppScreenImg from '../ui/AppScreenImg.astro';
+import GooglePlayBadge from '../ui/GooglePlayBadge.astro';
 import type { AppScreen } from '../../lib/appScreens';
 
 interface Props {
@@ -50,10 +51,10 @@ const SLIDE_SECONDS = 4.5;
           {t(lang, 'hero.cta_how')}
         </a>
         {site.launched ? (
-          <div class="flex flex-col sm:flex-row items-center gap-3">
+          <div class="flex flex-col sm:flex-row items-center gap-4">
             <span aria-hidden="true" class="text-white font-semibold">{t(lang, 'hero.cta_download')}</span>
             <a href={site.playStoreUrl} target="_blank" rel="noopener noreferrer">
-              <img src="/images/google-play-badge.svg" alt={t(lang, 'download.play_badge_live_alt')} width="135" height="40" class="h-14 w-auto" />
+              <GooglePlayBadge lang={lang} />
             </a>
           </div>
         ) : (
